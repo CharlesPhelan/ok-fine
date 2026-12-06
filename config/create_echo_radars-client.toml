@@ -1,0 +1,47 @@
+[monitor]
+	#Color palette used by sonar monitors.
+	#Allowed Values: HOT, GREEN, BLUE
+	palette = "HOT"
+	#Display gain applied to acoustic returns.
+	# Default: 1.0
+	# Range: 0.1 ~ 2.0
+	gain = 1.0
+	#Strength of multiplicative speckle noise.
+	# Default: 0.35
+	# Range: 0.0 ~ 1.0
+	speckle = 0.35
+	#Leave a visible gap between adjacent sonar return cells.
+	pointGaps = false
+	#Render one-block-wide sonar pixels and merge overlapping returns.
+	blockSizedPixels = true
+	#Non-mechanical sonar fade time in ticks. Forward sonar retains a 30% afterimage ahead of the next sweep and clears old pixels behind it. For scrolling history, -1 clears on a new scan and 0 replaces at the sweep front.
+	# Default: 60
+	# Range: -1 ~ 200
+	oldPixelLifetimeTicks = 60
+	#Rotating mechanical sonar pixel lifetime in ticks. 0 automatically targets 30% brightness at the next sweep.
+	# Default: 0
+	# Range: 0 ~ 400
+	mechanicalPixelLifetimeTicks = 0
+	#Immediately clear older sonar frames when the newest screen reveal reaches 100%.
+	clearOldPixelsWhenRefreshed = true
+	#Screen edge where new side-scan history frames appear.
+	#Allowed Values: BOTTOM, TOP, RIGHT, LEFT
+	sideScanDataPosition = "BOTTOM"
+
+[sonarGlass]
+	#Minimum distance in blocks from the camera at which the sonar-glass grid can be rendered.
+	# Default: 8.0
+	# Range: 0.0 ~ 32.0
+	minimumRenderDistance = 8.0
+	#Maximum distance in blocks from the camera to connected sonar glass at which its display is active.
+	# Default: 10
+	# Range: 1 ~ 128
+	activationDistance = 10
+	#Procedural grid projected through active sonar glass.
+	#Allowed Values: TRIANGLE_MESH, WAVY_LINES, ISOMETRIC_CUBES
+	gridStyle = "WAVY_LINES"
+
+[debug]
+	#Rays shown by the sonar debug tracer: OFF, MAIN, BEFORE_BLOCK, or ALL.
+	#Allowed Values: OFF, MAIN, BEFORE_BLOCK, ALL
+	rayMode = "ALL"

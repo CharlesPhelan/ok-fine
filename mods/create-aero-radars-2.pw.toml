@@ -1,0 +1,13 @@
+name = "Create Aero Radars"
+filename = "create_aero_radar-0.1.0-1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "4519d6dcfb10592b41fe6f995dc0d8f45c495d69"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8263340
+project-id = 1578228

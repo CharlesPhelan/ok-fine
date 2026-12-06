@@ -1,0 +1,13 @@
+name = "Rolled Homogenous Plus"
+filename = "rha_plus-1.0.4-1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "8bbcf9fed13ed91832682802b4a0974f693d31fc"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8380241
+project-id = 1529564

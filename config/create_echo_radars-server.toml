@@ -1,0 +1,109 @@
+[scanning]
+	#Legacy global horizontal beam count. Migrated to per-sonar values when the config screen is saved.
+	# Default: 51
+	# Range: 11 ~ 121
+	horizontalBeams = 51
+	#Legacy global vertical beam count. Migrated to per-sonar values when the config screen is saved.
+	# Default: 5
+	# Range: 1 ~ 50
+	verticalBeams = 5
+	#Additional rays emitted around a primary hit. Allowed values: 4, 8, or 16.
+	additionalRays = 8
+	#Only emit additional rays if no previously detected block is adjacent to the hit.
+	refineOnlyUndetectedNeighbors = false
+	#Minimum blocks before a hit that refinement rays re-scan; wide beam gaps increase this distance. 0 disables refinement.
+	# Default: 5
+	# Range: 0 ~ 16
+	hitRefinementBacktrackBlocks = 5
+	#Blocks advanced by each sub-ray per server tick.
+	# Default: 10
+	# Range: 1 ~ 16
+	blocksPerTick = 10
+	#Server ticks to wait after a completed ping before starting the next one.
+	# Default: 20
+	# Range: 0 ~ 200
+	pingPauseTicks = 20
+	#Server ticks to wait after a completed side-scan ping. Lower values update faster.
+	# Default: 20
+	# Range: 0 ~ 200
+	sideScanPingPauseTicks = 20
+	#Only start a new side-scan sonar ping after it moves at least half a block.
+	sideScanMovementOnly = false
+	#Maximum asynchronous unloaded chunk NBT reads per level.
+	# Default: 2
+	# Range: 1 ~ 8
+	maxConcurrentChunkReads = 2
+	#Worker threads used for sonar ray tracing.
+	# Default: 4
+	# Range: 1 ~ 8
+	traceWorkerThreads = 4
+	#Maximum selectable sonar range in blocks before field-of-view reduction is applied.
+	# Default: 96
+	# Range: 32 ~ 512
+	maximumSonarRange = 96
+	#Gradually reduce maximum sonar range after the selected angle sum exceeds two thirds of this sonar's maximum angle sum. At maximum angles the range is halved.
+	angleRangeReduction = true
+	#Hide entity tracks when a solid block blocks the direct sonar ray. Disabled by default.
+	entityOcclusionCheck = false
+
+		[scanning.beams.echo_sounder]
+			#Horizontal beams emitted by the echo_sounder sonar.
+			# Default: 51
+			# Range: 11 ~ 121
+			horizontal = 51
+			#Vertical sub-beams emitted by the echo_sounder sonar.
+			# Default: 15
+			# Range: 1 ~ 50
+			vertical = 15
+
+		[scanning.beams.mechanical_scanning_sonar]
+			#Horizontal beams emitted by the mechanical_scanning_sonar sonar.
+			# Default: 5
+			# Range: 1 ~ 121
+			horizontal = 5
+			#Vertical sub-beams emitted by the mechanical_scanning_sonar sonar.
+			# Default: 51
+			# Range: 1 ~ 81
+			vertical = 51
+
+		[scanning.beams.side_scan_sonar]
+			#Horizontal beams emitted by the side_scan_sonar sonar.
+			# Default: 5
+			# Range: 1 ~ 5
+			horizontal = 5
+			#Vertical sub-beams emitted by the side_scan_sonar sonar.
+			# Default: 17
+			# Range: 9 ~ 50
+			vertical = 17
+
+		[scanning.beams.sonar]
+			#Horizontal beams emitted by the sonar sonar.
+			# Default: 51
+			# Range: 11 ~ 121
+			horizontal = 51
+			#Vertical sub-beams emitted by the sonar sonar.
+			# Default: 15
+			# Range: 1 ~ 50
+			vertical = 15
+
+[debug]
+	#Log aggregate worker and batch trace time for all sonars every 10 seconds.
+	traceTime10s = false
+
+		[compat.cbcMilitarySupplement.torpedoGuidance]
+			#Maximum horizontal seeker angle from the torpedo's heading when it first enters fluid.
+			# Default: 180.0
+			# Range: 1.0 ~ 180.0
+			maxSeekDegrees = 180.0
+			#Maximum horizontal turn applied to a CBC Military Supplement torpedo each tick.
+			# Default: 3.0
+			# Range: 0.0 ~ 45.0
+			yawDegreesPerTick = 3.0
+			#Maximum depth correction applied to a CBC Military Supplement torpedo each tick.
+			# Default: 1.0
+			# Range: 0.0 ~ 10.0
+			pitchDegreesPerTick = 1.0
+			#Reference dive or climb angle at one block per tick for guided CBC Military Supplement torpedoes. Slower torpedoes receive a larger angle and faster torpedoes a smaller angle, up to an absolute 45 degree limit.
+			# Default: 10.0
+			# Range: 0.0 ~ 45.0
+			maxPitchDegrees = 10.0
