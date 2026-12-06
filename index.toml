@@ -1607,6 +1607,11 @@ hash = "8fb11f14908ef59ee9133d901d3db895c6dedf9c885059cf33e397f162d29413"
 metafile = true
 
 [[files]]
+file = "mods/kiwi.pw.toml"
+hash = "1e7f71291308eed4e185a70f11df86a95f524fd2866026199fd4b43641f3940d"
+metafile = true
+
+[[files]]
 file = "mods/kotlin-for-forge.pw.toml"
 hash = "1506a3d749a45bc760b3ad57ef1fbb959f0c166b6d1d4955114fd66db7a4855d"
 metafile = true
@@ -1759,6 +1764,11 @@ metafile = true
 [[files]]
 file = "mods/selene.pw.toml"
 hash = "d99554cf4022a273d2cc8108ed590c39965d244e3177316397f6cacc72cd2eb0"
+metafile = true
+
+[[files]]
+file = "mods/snow-real-magic.pw.toml"
+hash = "9dd47d88ab10416822bb964d7ae8d44e5b3c254c3079e876d6d6a36def332e5b"
 metafile = true
 
 [[files]]
