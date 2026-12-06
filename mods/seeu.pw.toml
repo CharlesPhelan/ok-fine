@@ -1,0 +1,13 @@
+name = "SeeU"
+filename = "seeu-neoforge-1.21.1-0.9.1.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "7e31f960db40a49be0c83684c91bfec15593017e"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8919785
+project-id = 1512427

@@ -1,0 +1,53 @@
+{
+  "biomes": [
+        [
+      {
+        "type": "REGISTRY_NAME",
+        "negate": false,
+        "value": "betternether:crimson_glowing_woods"
+      }
+    ],
+    [
+      {
+        "type": "REGISTRY_NAME",
+        "negate": false,
+        "value": "betternether:crimson_pinewood"
+      }
+    ],
+    [
+      {
+        "type": "REGISTRY_NAME",
+        "negate": false,
+        "value": "betternether:flooded_deltas"
+      }
+    ],
+    [
+      {
+        "type": "REGISTRY_NAME",
+        "negate": false,
+        "value": "betternether:nether_jungle"
+      }
+    ],
+    [
+      {
+        "type": "REGISTRY_NAME",
+        "negate": false,
+        "value": "betternether:nether_mushroom_forest"
+      }
+    ],
+    [
+      {
+        "type": "REGISTRY_NAME",
+        "negate": false,
+        "value": "betternether:nether_swampland"
+      }
+    ],
+    [
+      {
+        "type": "REGISTRY_NAME",
+        "negate": false,
+        "value": "betternether:gloomwood"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,13 @@
+name = "ProtoManly's Weather"
+filename = "pmweather-1.21.1-0.17.21-alpha.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/TfCsmTLI/versions/puZ3MI03/pmweather-1.21.1-0.17.21-alpha.jar"
+hash-format = "sha512"
+hash = "d6163ab47f1f13a9c9c95f71eb15bf27511d4b9898ef22197b688e33901bce59931b0fa7cb3a029109a719d77ac4fc011b8676c7d2b970439247daa86a5c819a"
+
+[update]
+[update.modrinth]
+mod-id = "TfCsmTLI"
+version = "puZ3MI03"

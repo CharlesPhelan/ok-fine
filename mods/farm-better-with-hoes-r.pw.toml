@@ -1,0 +1,13 @@
+name = "Farm Better with Hoes [Repackaged]"
+filename = "better-farming-with-hoes-1.0.1b.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "6b4ddb1cd47e8891b2650baa08c29334281258fb"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7563222
+project-id = 1451108

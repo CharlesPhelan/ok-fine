@@ -1,0 +1,13 @@
+name = "Farm Better with Hoes  - The Aether Compatibility [Repackaged]"
+filename = "better-farming-with-hoes-the-aether-compatibility-1.0.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "928ea636d69644b04f77a6640fc2a2d3e81bccd2"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7566354
+project-id = 1452148

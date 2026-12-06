@@ -1,0 +1,3 @@
+[particleWind]
+	#Let nearby PMWeather-IV custom particles drift with PMWeather wind.
+	enabled = true

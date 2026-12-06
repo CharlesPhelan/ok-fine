@@ -1,0 +1,47 @@
+[
+  {
+    "name": "0_remove_default_biome_spawns",
+    "biomeIds": [],
+    "category": "misc",
+    "weight": 1,
+    "minCount": 1,
+    "maxCount": 1,
+    "type": "REMOVE_DEFAULT"
+  },
+  {
+    "name": "minecraft:enderman",
+    "biomeIds": [
+      "betternether:old_warped_woodss",
+      "betternether:old_warped_woods",
+      "betternether:soul_plain",
+      "betternether:wart_forest",
+      "betternether:gloomwood"
+    ],
+    "category": "monster",
+    "weight": 60,
+    "minCount": 1,
+    "maxCount": 4,
+    "type": "ADD_OR_OVERRIDE"
+  },
+  {
+    "name": "alexsmobs:dropbear",
+    "biomeIds": [
+      "betternether:crimson_glowing_woods",
+      "betternether:crimson_pinewood",
+      "betternether:nether_jungle",
+      "betternether:nether_mushroom_forest",
+      "betternether:nether_mushroom_forest_edge",
+      "betternether:old_fungiwoods",
+      "betternether:old_warped_woods",
+      "betternether:poor_nether_grasslands",
+      "betternether:upside_down_forest",
+      "betternether:upside_down_forest_cleared",
+      "betternether:wart_forest"
+    ],
+    "category": "monster",
+    "weight": 14,
+    "minCount": 2,
+    "maxCount": 6,
+    "type": "ADD_OR_OVERRIDE"
+  }
+]

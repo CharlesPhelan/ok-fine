@@ -1,0 +1,13 @@
+name = "PMweather Aeronautics compat"
+filename = "pmweather_aeronautics-1.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "d1b99b6ddafecc8dafb840adbaa723bc91164b35"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9140470
+project-id = 1572033

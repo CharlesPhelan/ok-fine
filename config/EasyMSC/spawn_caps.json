@@ -1,0 +1,15 @@
+{
+  "aether:aether_aerwhale": 2,
+  "caverns_and_chasms:underground_water_ambient": 30,
+  "aether:aether_sky_monster": 8,
+  "aether:aether_surface_monster": 30,
+  "underground_water_creature": 10,
+  "ambient": 30,
+  "axolotls": 10,
+  "monster": 140,
+  "aether:aether_darkness_monster": 10,
+  "caverns_and_chasms:underground_ambient": 30,
+  "water_creature": 10,
+  "creature": 20,
+  "water_ambient": 40
+}
