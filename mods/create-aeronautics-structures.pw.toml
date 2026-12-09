@@ -1,0 +1,13 @@
+name = "Create Aeronautics Structures"
+filename = "cr_aero_structures.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "a40ccd7fd0b45059e358c5af3a6b05d9499f5056"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8189769
+project-id = 1550279

@@ -1,0 +1,140 @@
+[rendering]
+	#Hard cap on how many distinct video sources may have a live off-screen
+	#render target at once, across every monitor/multiview combined. Sources
+	#beyond this cap (lowest-priority/least-recently-wanted first) are not
+	#rendered and their monitors show NO SIGNAL until a slot frees up.
+	# Default: 4
+	# Range: 1 ~ 8
+	maxActiveFeeds = 4
+	#Max refresh rate (frames per second) for the feed currently on Program.
+	# Default: 15
+	# Range: 1 ~ 60
+	programFps = 15
+	#Max refresh rate for the feed currently on Preview.
+	# Default: 8
+	# Range: 1 ~ 60
+	previewFps = 8
+	#Max refresh rate for feeds not on Preview or Program but still linked/visible
+	#(e.g. a future multiview tile).
+	# Default: 3
+	# Range: 0 ~ 10
+	inactiveFps = 3
+	#Width in pixels of the Program feed's off-screen framebuffer
+	#(height = width * 9/16). Physical monitors don't need Minecraft's native
+	#resolution, so this is deliberately conservative.
+	# Default: 480
+	# Range: 64 ~ 960
+	programResolutionWidth = 480
+	#If the viewing player is farther than this from a camera (in blocks),
+	#its feed is skipped this tick to save render cost - the monitor keeps
+	#showing its last rendered frame (or NO SIGNAL if it never rendered one)
+	#rather than paying for a render nobody benefits from seeing sharply.
+	# Default: 128.0
+	# Range: 16.0 ~ 512.0
+	maxCameraRenderDistance = 128.0
+	#Uniform brightness multiplier applied when drawing a monitor's live feed
+	#texture (1.0 = unmodified).
+	# Default: 1.0
+	# Range: 0.2 ~ 2.0
+	monitorBrightness = 1.0
+	#If true (default), a video source stops rendering once no visible
+	#monitor/multiview has requested it recently. If false, a mixer's current
+	#Program source keeps rendering even while no linked monitor is in view
+	#(costs more, but avoids a stale first frame when a monitor comes back
+	#into view).
+	pauseFeedsWhenMonitorNotVisible = true
+
+[operator]
+	#Degrees per mouse-unit for pan while operating a camera.
+	# Default: 0.15
+	# Range: 0.01 ~ 2.0
+	panSpeed = 0.15
+	#Degrees per mouse-unit for tilt while operating a camera.
+	# Default: 0.15
+	# Range: 0.01 ~ 2.0
+	tiltSpeed = 0.15
+	#Minimum field of view (degrees) at maximum zoom-in.
+	# Default: 4.0
+	# Range: 1.0 ~ 90.0
+	zoomMinFov = 4.0
+	#Maximum field of view (degrees) at minimum zoom (zoomed out).
+	# Default: 70.0
+	# Range: 10.0 ~ 110.0
+	zoomMaxFov = 70.0
+	#Shows an extra HUD panel with raw player/camera/lens/render-camera
+	#position and pan/tilt/yaw/pitch/FOV numbers while operating a camera.
+	#For diagnosing the operator viewpoint only — off by default.
+	debugOperatorCamera = false
+	#Shows a diagnostic panel on the Broadcast Monitor configuration screen
+	#with the raw video-feed pipeline state (requested?, resolved source,
+	#chunk loaded?, cache entry/render target exist?, last render attempt/
+	#success, texture id, failure flag) - for tracing exactly where a black
+	#screen is stalling. Off by default.
+	debugVideoFeed = false
+	#Draws large oversized RGBYW corner/origin markers (plus throttled
+	#SCREEN_MARKER log lines with the real transformed coordinates) on top of
+	#a monitor's screen-quad diagnostic pattern - used to root-cause the D-013
+	#'thin strip' rendering bug (see DECISIONS.md D-013/D-020). That bug is now
+	#manually confirmed fixed; this stays available for future render-order/
+	#geometry regressions but is off by default so normal diagnostic use
+	#(debugVideoFeed's RED/GREEN/CHECKERBOARD) isn't cluttered by it. Requires
+	#debugVideoFeed to also be on.
+	debugScreenMarkers = false
+
+[visuals]
+	#Temporary fallback: renders the Pedestal Camera with the original
+	#simple gray-box placeholder model instead of the new detailed original
+	#model, for comparison while the new model is being manually verified.
+	#Both models are original BroadcastCraft assets either way.
+	useLegacyPedestalModel = false
+	#Analog-television picture treatment applied to Televisions
+	#(the audience's sets) - scanlines plus a period colour cast.
+	#Broadcast Monitors are always left clean, the same way a real
+	#gallery looks at clean feeds off the mixer.
+	#OFF  = clean digital picture.
+	#PAL  = 625-line/50Hz feel: finer scanlines, cooler and stable.
+	#NTSC = 525-line/60Hz feel: coarser scanlines, warm colour cast.
+	analogLook = "OFF"
+
+[audio]
+	#Requires Simple Voice Chat; ignored entirely without it.
+	#When on, a player speaking in front of a camera that is on
+	#Program is heard from every Television tuned to that station,
+	#however far away. Preview and off-air cameras carry no audio,
+	#the same way they carry no picture.
+	broadcastAudioEnabled = true
+	#How close a player must be to an on-air camera to be picked up,
+	#in blocks - the camera's microphone range.
+	# Default: 8.0
+	# Range: 1.0 ~ 64.0
+	broadcastAudioMicRange = 8.0
+	#How far broadcast audio carries from the Television it comes out
+	#of, in blocks. This is the TV's own speaker volume, not the range
+	#of the broadcast itself, which is unlimited.
+	# Default: 12.0
+	# Range: 1.0 ~ 64.0
+	broadcastAudioSpeakerRange = 12.0
+
+[streamdeck]
+	#Runs a local HTTP server (127.0.0.1 only, never reachable from the
+	#network) that the BroadcastCraft Stream Deck plugin talks to, so a
+	#director can cut/preview/black without opening the mixer's GUI or
+	#running Bitfocus Companion. Requests need the token printed to the log
+	#and written to config/broadcastcraft/streamdeck.token on first start.
+	streamDeckEnabled = false
+	#Port for the local Stream Deck control server. Only change this if it
+	#conflicts with something else already using it on your machine - the
+	#Stream Deck plugin's property inspector needs the same value.
+	# Default: 21851
+	# Range: 1024 ~ 65535
+	streamDeckPort = 21851
+
+[ndi]
+	#Sends the nearest Vision Mixer's Program output out as an NDI
+	#video source, so OBS, vMix or any other NDI-capable software can
+	#use it directly - no capture card, no window capture. Requires
+	#NDI Tools (or any NDI Runtime install) from ndi.video - not bundled,
+	#same optional-dependency shape as Simple Voice Chat.
+	ndiEnabled = false
+	#Name this source shows up as in NDI-capable software.
+	ndiSourceName = "BroadcastCraft Program"

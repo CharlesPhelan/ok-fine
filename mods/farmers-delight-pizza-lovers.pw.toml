@@ -1,0 +1,13 @@
+name = "Farmers Delight: Pizza Lovers"
+filename = "FarmersDelightPizzaLovers.V1.2.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "e3ad49cf31cc13ff39db6a0d4557d8de7e4db806"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8195245
+project-id = 1549710

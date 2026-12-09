@@ -1,0 +1,13 @@
+name = "Show armor durability"
+filename = "show_armor_durability 2 neoforge 1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "c05c05b5db9469256967a33cf24b60a23e4de37c"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7604700
+project-id = 1276094

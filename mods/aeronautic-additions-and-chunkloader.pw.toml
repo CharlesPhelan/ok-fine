@@ -1,0 +1,13 @@
+name = "Aeronautic Additions and ChunkLoader"
+filename = "aeronauticadditions_neoforge_mc_1.21.1-1.2.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "0eeab8d01b2fa363c67cfebae58eb3a4445542bf"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8614238
+project-id = 1526662

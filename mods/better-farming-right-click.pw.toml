@@ -1,0 +1,13 @@
+name = "Better Farming Right Click + Right Click Harvest"
+filename = "better_farming_right_click-neoforge-1.21.1-1.1.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "6263ac735017ff366f89044ffc86b63b32164837"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7214898
+project-id = 1033824

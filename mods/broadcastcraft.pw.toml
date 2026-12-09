@@ -1,0 +1,13 @@
+name = "Broadcast Craft"
+filename = "broadcastcraft-0.6.3.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "b979cdaad9c0866e47d352ef4ef4eef29a31a8bf"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8953128
+project-id = 1642180

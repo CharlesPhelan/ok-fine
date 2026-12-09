@@ -1,0 +1,13 @@
+name = "Counter Block"
+filename = "countermod-1.0.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "c941d5b7a70101b2ca823d24fab6b904a870df84"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8062102
+project-id = 1538039

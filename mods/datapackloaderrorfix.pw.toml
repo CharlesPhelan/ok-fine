@@ -1,0 +1,13 @@
+name = "datapackloaderrorfix"
+filename = "datapackloaderrorfix-neoforge-1.21-2.0.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "940c4f88c055bcaed3ee7d495bc4b78b1ca53320"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7612874
+project-id = 1448825

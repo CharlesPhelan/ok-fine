@@ -1,0 +1,13 @@
+name = "Create: Broadcast Station"
+filename = "broadcaststation-1.1.0beta2.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "0460c360ee962a84c2099ce7c978b6bc6cde9de6"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9550109
+project-id = 1791584
