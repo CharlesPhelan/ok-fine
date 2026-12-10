@@ -2167,6 +2167,11 @@ hash = "3872eeb409b1a2b5acdf5a270825a9e703e240ee8230a08b820a21c19f14c27e"
 metafile = true
 
 [[files]]
+file = "mods/create-propulsion-simulated.pw.toml"
+hash = "df11e99922d21336ecfbb0c8ffb6ed942c2f73e32658b39afd1c4edf6b5d0ab3"
+metafile = true
+
+[[files]]
 file = "mods/create-radars.pw.toml"
 hash = "3a27cbefc7390d3a842eb4479a4f3f026a82fcb5f260991c41b8489574202392"
 metafile = true
