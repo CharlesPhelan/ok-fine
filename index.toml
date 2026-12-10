@@ -82,7 +82,7 @@ hash = "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
 
 [[files]]
 file = "config/EasyMSC/spawn_rates.json"
-hash = "d73920d39098f55ba03f3bb59c1bff7c0b27f72e6f204d7bfbcfa3bcca7f8407"
+hash = "80c444e9ad5b17f881d7ff9e9fce46b7205c4aa1e5d7d92bfa07223df7c817f2"
 
 [[files]]
 file = "config/EasyMSC/spawn_rule_assignments.json"
@@ -658,7 +658,7 @@ hash = "0b05a8814f09fead55b1901b7efab7d3ab87227ea3fc6b5e65a6197261832710"
 
 [[files]]
 file = "config/biomeswevegone/world_generation.json"
-hash = "6fb6ff3e2cb4d1c47431b2e9fb48090fd985e0b43777949ec0c346cda85e532d"
+hash = "4e644f8324221022aed71d39b3d56a6cd189d5bd3f67c4aa72b889fb208421da"
 
 [[files]]
 file = "config/blueprint-client.toml"
@@ -950,7 +950,7 @@ hash = "1dbb6f829ad6278d6e984aea06d0cdd852b1cbaf149fd5f93028c3545634a367"
 
 [[files]]
 file = "config/fabric/indigo-renderer.properties"
-hash = "a49105349ed4aec580f3821881cc914118b6053bce38eac32dab938c1459cb8b"
+hash = "1eadb8629dafd479ec5c78a481d6ea170e0e5983255e79b0a99d7edd9664a59d"
 
 [[files]]
 file = "config/farmersdelight-client.toml"
@@ -1002,7 +1002,7 @@ hash = "4d3264b58c502afaeca3f44e8d2db0843c54b8ba957afd21a2d450fe10dafefb"
 
 [[files]]
 file = "config/iris.properties"
-hash = "5c0b7266519edc12551e8a25472e763741c521d7ea01ea57571ca940ebae4078"
+hash = "9f1f10bba9a06a2e79c9865fedb410f988bd6369fdac70c6356c50f7792615a7"
 
 [[files]]
 file = "config/iteminteractions-client.toml"
