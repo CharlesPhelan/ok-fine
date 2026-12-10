@@ -1,1 +1,12 @@
-[]
+[
+  {
+    "name": "aquamirae:anglerfish",
+    "priority": 0,
+    "minLight": 0,
+    "maxLight": 5,
+    "weather": "any",
+    "skyAccess": "no_sky",
+    "biomeIds": [],
+    "strict": false
+  }
+]

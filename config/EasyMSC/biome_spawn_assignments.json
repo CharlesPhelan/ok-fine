@@ -2,10 +2,10 @@
   "minecraft:enderman": [
     "minecraft:enderman"
   ],
-  "alexsmobs:dropbear": [
-    "alexsmobs:dropbear"
-  ],
   "aquamirae:anglerfish": [
     "aquamirae:anglerfish"
+  ],
+  "alexsmobs:dropbear": [
+    "alexsmobs:dropbear"
   ]
 }

@@ -18,7 +18,7 @@ hash = "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
 
 [[files]]
 file = "config/EasyMSC/biome_spawn_assignments.json"
-hash = "2fa029f457959630705f9673fd46f0031d545e12a53a50b8f6be42d9e89098cf"
+hash = "661bcd629c984b5da699ef82c598b8a6d6a5fbae2f56bfb857b79bba5ceab254"
 
 [[files]]
 file = "config/EasyMSC/biome_spawns.json"
@@ -90,7 +90,7 @@ hash = "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
 
 [[files]]
 file = "config/EasyMSC/spawn_rules.json"
-hash = "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+hash = "2aca744b4cbc3c3f53c634efb97fc9fd2a60e3cde57d8fb6bd47e74fc6c629a5"
 
 [[files]]
 file = "config/EasyMSC/structure_spawn_assignments.json"
@@ -986,7 +986,7 @@ hash = "1dbb6f829ad6278d6e984aea06d0cdd852b1cbaf149fd5f93028c3545634a367"
 
 [[files]]
 file = "config/fabric/indigo-renderer.properties"
-hash = "690319f7efef64c880d7e37bc03b96e2a461bc44cd10415ddefa4e53b79eedd2"
+hash = "5dd6547fae4634f856c4a09fb3b6cf2580c9b6bb52def09f15b8cea497ad6862"
 
 [[files]]
 file = "config/farmersdelight-client.toml"
@@ -1042,7 +1042,7 @@ hash = "4d3264b58c502afaeca3f44e8d2db0843c54b8ba957afd21a2d450fe10dafefb"
 
 [[files]]
 file = "config/iris.properties"
-hash = "2462d6085622b3c7230f54cafae32ed6d5af62cc134ea49d57fa8b666a8e242f"
+hash = "5c022a5385b6ac22c27c5ed77fc989d457864c5d8321f2e6c5bbe5056713fccb"
 
 [[files]]
 file = "config/iteminteractions-client.toml"
