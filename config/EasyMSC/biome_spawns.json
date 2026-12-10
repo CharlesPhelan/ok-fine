@@ -9,6 +9,17 @@
     "type": "REMOVE_DEFAULT"
   },
   {
+    "name": "aquamirae:anglerfish",
+    "biomeIds": [
+      "minecraft:deep_cold_ocean"
+    ],
+    "category": "monster",
+    "weight": 4,
+    "minCount": 1,
+    "maxCount": 1,
+    "type": "ADD_OR_OVERRIDE"
+  },
+  {
     "name": "minecraft:enderman",
     "biomeIds": [
       "betternether:old_warped_woodss",
