@@ -797,6 +797,106 @@
     "maxWaterDepth": 55,
     "implosionChance": 0.67
   },
+  "alexsmobs:banana_peel": {
+    "maxWaterDepth": 3,
+    "implosionChance": 0.85
+  },
+  "alexsmobs:banana_slug_slime_block": {
+    "maxWaterDepth": 1,
+    "implosionChance": 0.85
+  },
+  "alexsmobs:bison_carpet": {
+    "maxWaterDepth": 12,
+    "implosionChance": 0.85
+  },
+  "alexsmobs:bison_fur_block": {
+    "maxWaterDepth": 12,
+    "implosionChance": 0.85
+  },
+  "alexsmobs:caiman_egg": {
+    "maxWaterDepth": 15,
+    "implosionChance": 0.85
+  },
+  "alexsmobs:capsid": {
+    "maxWaterDepth": 7,
+    "implosionChance": 0.85
+  },
+  "alexsmobs:crocodile_egg": {
+    "maxWaterDepth": 15,
+    "implosionChance": 0.85
+  },
+  "alexsmobs:crystalized_banana_slug_mucus": {
+    "maxWaterDepth": 1,
+    "implosionChance": 0.85
+  },
+  "alexsmobs:ender_residue": {
+    "maxWaterDepth": 3,
+    "implosionChance": 0.85
+  },
+  "alexsmobs:gustmaker": {
+    "maxWaterDepth": 27,
+    "implosionChance": 0.835
+  },
+  "alexsmobs:hummingbird_feeder": {
+    "maxWaterDepth": 8,
+    "implosionChance": 0.85
+  },
+  "alexsmobs:leafcutter_ant_chamber": {
+    "maxWaterDepth": 21,
+    "implosionChance": 0.85
+  },
+  "alexsmobs:leafcutter_anthill": {
+    "maxWaterDepth": 12,
+    "implosionChance": 0.85
+  },
+  "alexsmobs:platypus_egg": {
+    "maxWaterDepth": 15,
+    "implosionChance": 0.85
+  },
+  "alexsmobs:rainbow_glass": {
+    "maxWaterDepth": 1,
+    "implosionChance": 0.85
+  },
+  "alexsmobs:red_sand_circle": {
+    "maxWaterDepth": 8,
+    "implosionChance": 0.85
+  },
+  "alexsmobs:sand_circle": {
+    "maxWaterDepth": 8,
+    "implosionChance": 0.85
+  },
+  "alexsmobs:sculk_boomer": {
+    "maxWaterDepth": 100,
+    "implosionChance": 0.4
+  },
+  "alexsmobs:skunk_spray": {
+    "maxWaterDepth": 1,
+    "implosionChance": 0.85
+  },
+  "alexsmobs:straddlite_block": {
+    "maxWaterDepth": 300,
+    "implosionChance": 0.05
+  },
+  "alexsmobs:terrapin_egg": {
+    "maxWaterDepth": 15,
+    "implosionChance": 0.85
+  },
+  "alexsmobs:transmutation_table": {
+    "maxWaterDepth": 18,
+    "implosionChance": 0.85
+  },
+  "alexsmobs:triops_eggs": {
+    "maxWaterDepth": 1,
+    "implosionChance": 0.85
+  },
+  "alexsmobs:void_worm_beak": {
+    "maxWaterDepth": 16,
+    "implosionChance": 0.85
+  },
+  "alexsmobs:void_worm_effigy": {
+    "maxWaterDepth": 27,
+    "implosionChance": 0.835
+  },
   "amendments:biomeswevegone/wall_blue_glow_bottle": {
     "maxWaterDepth": 58,
     "implosionChance": 0.65
@@ -11089,62 +11189,6 @@
     "maxWaterDepth": 64,
     "implosionChance": 0.615
   },
-  "broadcaststation:auto_ticker": {
-    "maxWaterDepth": 45,
-    "implosionChance": 0.73
-  },
-  "broadcaststation:cable_connector": {
-    "maxWaterDepth": 15,
-    "implosionChance": 0.85
-  },
-  "broadcaststation:camera": {
-    "maxWaterDepth": 45,
-    "implosionChance": 0.73
-  },
-  "broadcaststation:computer": {
-    "maxWaterDepth": 45,
-    "implosionChance": 0.73
-  },
-  "broadcaststation:mc_player": {
-    "maxWaterDepth": 45,
-    "implosionChance": 0.73
-  },
-  "broadcaststation:on_air_sign": {
-    "maxWaterDepth": 5,
-    "implosionChance": 0.85
-  },
-  "broadcaststation:relay_station": {
-    "maxWaterDepth": 45,
-    "implosionChance": 0.73
-  },
-  "broadcaststation:studio_timer": {
-    "maxWaterDepth": 36,
-    "implosionChance": 0.784
-  },
-  "broadcaststation:tape_workbench": {
-    "maxWaterDepth": 45,
-    "implosionChance": 0.73
-  },
-  "broadcaststation:transmitter": {
-    "maxWaterDepth": 45,
-    "implosionChance": 0.73
-  },
-  "broadcaststation:tv": {
-    "maxWaterDepth": 45,
-    "implosionChance": 0.73
-  },
-  "broadcaststation:tv_antenna": {
-    "maxWaterDepth": 24,
-    "implosionChance": 0.85
-  },
-  "broadcaststation:vcr": {
-    "maxWaterDepth": 45,
-    "implosionChance": 0.73
-  },
-  "broadcaststation:video_switcher": {
-    "maxWaterDepth": 45,
-    "implosionChance": 0.73
-  },
   "cataclysm:abyssal_egg": {
     "maxWaterDepth": 151,
     "implosionChance": 0.1
@@ -15144,6 +15188,10 @@
   "cbcballistic:ballistic_computer": {
     "maxWaterDepth": 73,
     "implosionChance": 0.56
+  },
+  "citadel:lectern": {
+    "maxWaterDepth": 25,
+    "implosionChance": 0.85
   },
   "copycats:copycat_base": {
     "maxWaterDepth": 120,
@@ -24820,138 +24868,6 @@
   "createmoregirder:weathered_iron_truss_strut": {
     "maxWaterDepth": 66,
     "implosionChance": 0.604
-  },
-  "createpropulsion:advanced_tilt_adapter": {
-    "maxWaterDepth": 70,
-    "implosionChance": 0.58
-  },
-  "createpropulsion:cable": {
-    "maxWaterDepth": 55,
-    "implosionChance": 0.67
-  },
-  "createpropulsion:cable_hub": {
-    "maxWaterDepth": 85,
-    "implosionChance": 0.49
-  },
-  "createpropulsion:cable_relay": {
-    "maxWaterDepth": 85,
-    "implosionChance": 0.49
-  },
-  "createpropulsion:copycat_wing": {
-    "maxWaterDepth": 30,
-    "implosionChance": 0.81666666
-  },
-  "createpropulsion:copycat_wing_12": {
-    "maxWaterDepth": 30,
-    "implosionChance": 0.81666666
-  },
-  "createpropulsion:copycat_wing_8": {
-    "maxWaterDepth": 30,
-    "implosionChance": 0.81666666
-  },
-  "createpropulsion:coral": {
-    "maxWaterDepth": 300,
-    "implosionChance": 0.05
-  },
-  "createpropulsion:coral_generator": {
-    "maxWaterDepth": 61,
-    "implosionChance": 0.6333333
-  },
-  "createpropulsion:creative_thruster": {
-    "maxWaterDepth": 151,
-    "implosionChance": 0.1
-  },
-  "createpropulsion:creative_vector_thruster": {
-    "maxWaterDepth": 151,
-    "implosionChance": 0.1
-  },
-  "createpropulsion:deepslate_platinum_ore": {
-    "maxWaterDepth": 73,
-    "implosionChance": 0.56
-  },
-  "createpropulsion:ion_thruster": {
-    "maxWaterDepth": 151,
-    "implosionChance": 0.1
-  },
-  "createpropulsion:liquid_burner": {
-    "maxWaterDepth": 42,
-    "implosionChance": 0.75
-  },
-  "createpropulsion:liquid_vector_thruster": {
-    "maxWaterDepth": 151,
-    "implosionChance": 0.1
-  },
-  "createpropulsion:oxidizer": {
-    "maxWaterDepth": 300,
-    "implosionChance": 0.05
-  },
-  "createpropulsion:platinum_block": {
-    "maxWaterDepth": 161,
-    "implosionChance": 0.05
-  },
-  "createpropulsion:platinum_casing": {
-    "maxWaterDepth": 161,
-    "implosionChance": 0.05
-  },
-  "createpropulsion:platinum_fluid_tank": {
-    "maxWaterDepth": 39,
-    "implosionChance": 0.76666665
-  },
-  "createpropulsion:platinum_fluid_vessel": {
-    "maxWaterDepth": 39,
-    "implosionChance": 0.76666665
-  },
-  "createpropulsion:platinum_ore": {
-    "maxWaterDepth": 55,
-    "implosionChance": 0.67
-  },
-  "createpropulsion:raw_platinum_block": {
-    "maxWaterDepth": 98,
-    "implosionChance": 0.41333333
-  },
-  "createpropulsion:redstone_converter": {
-    "maxWaterDepth": 1,
-    "implosionChance": 0.85
-  },
-  "createpropulsion:redstone_transmission": {
-    "maxWaterDepth": 70,
-    "implosionChance": 0.58
-  },
-  "createpropulsion:solid_burner": {
-    "maxWaterDepth": 39,
-    "implosionChance": 0.76666665
-  },
-  "createpropulsion:solid_fuel_thruster": {
-    "maxWaterDepth": 151,
-    "implosionChance": 0.1
-  },
-  "createpropulsion:stirling_engine": {
-    "maxWaterDepth": 39,
-    "implosionChance": 0.76666665
-  },
-  "createpropulsion:tempered_wing": {
-    "maxWaterDepth": 27,
-    "implosionChance": 0.8333333
-  },
-  "createpropulsion:thruster": {
-    "maxWaterDepth": 151,
-    "implosionChance": 0.1
-  },
-  "createpropulsion:tilt_adapter": {
-    "maxWaterDepth": 70,
-    "implosionChance": 0.58
-  },
-  "createpropulsion:turpentine": {
-    "maxWaterDepth": 300,
-    "implosionChance": 0.05
-  },
-  "createpropulsion:vector_thruster": {
-    "maxWaterDepth": 151,
-    "implosionChance": 0.1
-  },
-  "createpropulsion:wing": {
-    "maxWaterDepth": 27,
-    "implosionChance": 0.8333333
   },
   "croptopia:almond_crop": {
     "maxWaterDepth": 3,
