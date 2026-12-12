@@ -22,7 +22,7 @@ hash = "661bcd629c984b5da699ef82c598b8a6d6a5fbae2f56bfb857b79bba5ceab254"
 
 [[files]]
 file = "config/EasyMSC/biome_spawns.json"
-hash = "5b5d66b0bbc008276a6d14fb8053d087f3acd0638ea0174e3f6df1f50177bc9f"
+hash = "929761ffb54dcbf51eb6d903df1ca64d25a23b3fa9685035494ae1f45993d182"
 
 [[files]]
 file = "config/EasyMSC/despawn.json"
@@ -986,7 +986,7 @@ hash = "1dbb6f829ad6278d6e984aea06d0cdd852b1cbaf149fd5f93028c3545634a367"
 
 [[files]]
 file = "config/fabric/indigo-renderer.properties"
-hash = "5dd6547fae4634f856c4a09fb3b6cf2580c9b6bb52def09f15b8cea497ad6862"
+hash = "74ab43db3b12bb18ed2fd6663aa3ea034813aa7566e5a2060b4d2ca231449fa3"
 
 [[files]]
 file = "config/farmersdelight-client.toml"
@@ -1006,7 +1006,7 @@ hash = "9cd5ca809de8aebb75b719e0a3628c79a1d2e46b56e7d6d6fc126855b4d2a0b5"
 
 [[files]]
 file = "config/flywheel-client.toml"
-hash = "49414280350d38397bb99dc9f721e07e8d3d17920094455f08ae10079d460d9a"
+hash = "9b9525f6baadc8312819ae21ad8688b20fb887e0e2bec4bceece4cbb296196b8"
 
 [[files]]
 file = "config/fml.toml"
@@ -1042,7 +1042,7 @@ hash = "4d3264b58c502afaeca3f44e8d2db0843c54b8ba957afd21a2d450fe10dafefb"
 
 [[files]]
 file = "config/iris.properties"
-hash = "5c022a5385b6ac22c27c5ed77fc989d457864c5d8321f2e6c5bbe5056713fccb"
+hash = "fd072cf8ff9fd69ede7189e959c98a59fa273665c1b1bdb44f17e39c8c6b3efa"
 
 [[files]]
 file = "config/iteminteractions-client.toml"
@@ -1306,7 +1306,7 @@ hash = "75dd915a19ff7f0b2b66b766e813c10c48eb21ef131d63234ee03d75f7a9c338"
 
 [[files]]
 file = "config/screenshot_viewer-client.toml"
-hash = "497b33de51cb17ae64aa201aad490bff4e1ec726330351d29526b24b89d3c11f"
+hash = "511cd9b28250a49360b251d60ba43ebbc52930fe664aa718fad84229abd8da59"
 
 [[files]]
 file = "config/seeu-client.json"
@@ -1358,7 +1358,7 @@ hash = "e9cbb9b8671d14207841fb4bc6aace9a171840c3a5acdbcbcd22691439cc9da1"
 
 [[files]]
 file = "config/sodium-fingerprint.json"
-hash = "16e2fafe465c8fe7d29b01a51b6093e2d47ebaa11eb12860c2bffeec50a575ac"
+hash = "aeea549e04bd877740630e4cd018f8a5ae69bf37ead5b6656ea559a60acf504e"
 
 [[files]]
 file = "config/sodium-mixins.properties"
