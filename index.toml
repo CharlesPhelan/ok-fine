@@ -3025,10 +3025,6 @@ hash = "d1baffd370868590fcb2785146c278df5781d20994022749c53c0f9b2bffc7fc"
 metafile = true
 
 [[files]]
-file = "resourcepacks/AlexMobs_Quark_Spawns.zip"
-hash = "2cdcfa54f1481666a9edb15d7adabfc7b0df9f56c1fc04efe641982be7a8c8b0"
-
-[[files]]
 file = "shaderpacks/complementary-reimagined.pw.toml"
 hash = "fe2fb19ba4d0fec45626237b701d857ac3c7c961efd5b4b7ccfff6cd512872f8"
 metafile = true
