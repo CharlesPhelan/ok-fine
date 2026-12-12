@@ -653,6 +653,22 @@ file = "config/betterthirdperson-common.toml"
 hash = "55406dc103678dc459c50fbb85bcdc7b9e7421576b4ee56e57344dd6c79cf140"
 
 [[files]]
+file = "config/biomecontrolengine/biomes.json"
+hash = "4ace1c228d02d8e441dcdfca24fa3e3df8188221e1de543ba5d594d0c310e39b"
+
+[[files]]
+file = "config/biomecontrolengine/dimensions_cache.json"
+hash = "1350ad0abea2d09103b4d8d4a61db882e142c16660d430ad77c94ee8eff7f8dc"
+
+[[files]]
+file = "config/biomecontrolengine/manual_uneditable_biomes.json"
+hash = "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+
+[[files]]
+file = "config/biomecontrolengine/nonstandard_biome_tags.json"
+hash = "a94976b54141b241a049d4ec708dab04ca4dadd7ba1194db5ec3bf4a39989489"
+
+[[files]]
 file = "config/biomeswevegone/misc.json"
 hash = "cbfac13949317e4e49f95e9cf16a7d9cb36d6d4b873eadf2329bae57bc3ff742"
 
@@ -986,7 +1002,7 @@ hash = "1dbb6f829ad6278d6e984aea06d0cdd852b1cbaf149fd5f93028c3545634a367"
 
 [[files]]
 file = "config/fabric/indigo-renderer.properties"
-hash = "5dd6547fae4634f856c4a09fb3b6cf2580c9b6bb52def09f15b8cea497ad6862"
+hash = "03d4ca1b1963227c321c572f2a649f0a76b2e6a69e482b9f350715748d8e0f9d"
 
 [[files]]
 file = "config/farmersdelight-client.toml"
@@ -1042,7 +1058,7 @@ hash = "4d3264b58c502afaeca3f44e8d2db0843c54b8ba957afd21a2d450fe10dafefb"
 
 [[files]]
 file = "config/iris.properties"
-hash = "5c022a5385b6ac22c27c5ed77fc989d457864c5d8321f2e6c5bbe5056713fccb"
+hash = "c2dadbb5dbbcb39472467dabeeeafdf28100e2ebc935995954423df9dcc6de3a"
 
 [[files]]
 file = "config/iteminteractions-client.toml"
@@ -1366,7 +1382,7 @@ hash = "b627c4456e6fa0bc4b5f85e2f1cd949faedae3cb9afdaf2a5f52e6f3b6ae1f01"
 
 [[files]]
 file = "config/sodium-options.json"
-hash = "44478bef0973f1aa587c0493568a5cbc5426233b611f14bd2be489b5b862fa7f"
+hash = "ef3242a314c4311b64b88ce016acea790d42a35f7c81f0a02934841e64efcda1"
 
 [[files]]
 file = "config/sophisticatedbackpacks-common.toml"
@@ -1929,6 +1945,11 @@ metafile = true
 [[files]]
 file = "mods/balm.pw.toml"
 hash = "a08668f08c95c4c28f37aeb856d2201512154d4e0cc32f538962ddcc7c017edc"
+metafile = true
+
+[[files]]
+file = "mods/bce.pw.toml"
+hash = "8c420446bd2f28c42ab9852e3b77cfb3c471c3ef05f406eed4b1a413b34d0af1"
 metafile = true
 
 [[files]]
