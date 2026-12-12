@@ -1,0 +1,13 @@
+name = "Biome Control Engine (BCE)"
+filename = "biomecontrolengine-0.2.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "ef3c2bfec9dff643af4572d17fed5a0eb1fa044a"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10131377
+project-id = 1668933
