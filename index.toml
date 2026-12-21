@@ -1130,7 +1130,7 @@ hash = "1dbb6f829ad6278d6e984aea06d0cdd852b1cbaf149fd5f93028c3545634a367"
 
 [[files]]
 file = "config/fabric/indigo-renderer.properties"
-hash = "d93af0e30c376aeb7af1e47ad28598fc542eff04a38658de22587732caa7d704"
+hash = "b78b3662dc3dc48a67ef09774a92ef5304aa8256ea9300dbdc4e950a21cef7c6"
 
 [[files]]
 file = "config/fancytabsections-client.toml"
@@ -1206,7 +1206,7 @@ hash = "4d3264b58c502afaeca3f44e8d2db0843c54b8ba957afd21a2d450fe10dafefb"
 
 [[files]]
 file = "config/iris.properties"
-hash = "2119b89bd36d12471e5e67d4a044cf6504f31402f06f684b183c9f93101b9147"
+hash = "63a61d3334cca7d83399e1c85e5b864e0736841da5c22b0239721ffd087dd82c"
 
 [[files]]
 file = "config/iteminteractions-client.toml"
@@ -1538,7 +1538,7 @@ hash = "497b33de51cb17ae64aa201aad490bff4e1ec726330351d29526b24b89d3c11f"
 
 [[files]]
 file = "config/scrolljump.properties"
-hash = "d7bfa7ff09d6d5e3a340a72cf24f11b64a9d2ea050150179e6466d734d121918"
+hash = "dfb626698a34b9a4ec969614ec76efc53878522140ec79a38d6742ee5c702012"
 
 [[files]]
 file = "config/seeu-client.json"
@@ -3248,8 +3248,8 @@ hash = "e56d3201de9a3b550691daa71e8057ee0567e50a352f06276d6249707c739fd8"
 metafile = true
 
 [[files]]
-file = "mods/scrolljump-1.0.0.jar"
-hash = "84d31be875ecb3159b3d815a7d40f776899d08ec5a2d08d38ba799b294c0a776"
+file = "mods/scrolljump-1.0.1.jar"
+hash = "bcf963a75f6f9d2a9fb7bdf16572dcb95a88384d640eb648c5ab2f02b9d9067c"
 
 [[files]]
 file = "mods/seamlesstrading.pw.toml"
