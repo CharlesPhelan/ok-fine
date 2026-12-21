@@ -1,0 +1,46 @@
+#Allow computers to acquire loading leases. Disabling releases existing leases with grace.
+enabled = true
+#Maximum simultaneous leases, including those in release grace.
+# Default: 32
+# Range: 1 ~ 1024
+maxActiveCraft = 32
+#Lease expires without a heartbeat after this many game seconds.
+# Default: 6
+# Range: 2 ~ 60
+heartbeatSeconds = 6
+#Maximum lifetime of one lease, in game seconds. Renewal never resets this deadline.
+# Default: 300
+# Range: 20 ~ 3600
+maxFlightSeconds = 300
+#Ticks retained after release, expiry or shutdown. This does not turn off propulsion.
+# Default: 20
+# Range: 14 ~ 100
+releaseGraceTicks = 20
+#Ticks between scans for stale tickets owned by this mod. Other ticket types are untouched.
+# Default: 200
+# Range: 20 ~ 1200
+orphanScanIntervalTicks = 200
+#Log every lease acquisition/release at INFO. Otherwise these use DEBUG.
+logLifecycle = false
+
+[terrain]
+	#Queue normal world chunks around the craft as well as the native Sable ticket.
+	enabled = true
+	#Chunk margin around the complete craft footprint, not just its centre.
+	# Default: 1
+	# Range: 1 ~ 2
+	marginChunks = 1
+	#Predict terrain requirements this many game seconds ahead using current velocity.
+	# Default: 0.6
+	# Range: 0.0 ~ 3.0
+	lookaheadSeconds = 0.6
+	#Maximum predictive distance in blocks. Teleports are not predicted.
+	# Default: 162.0
+	# Range: 0.0 ~ 512.0
+	maxLookaheadBlocks = 162.0
+	#Maximum terrain ticket centres per craft. An oversized current footprint is refused.
+	#Prediction is shortened when it exceeds this budget; status.terrainClamped reports this.
+	#Each centre uses a vanilla region ticket, which also loads neighbouring chunks.
+	# Default: 64
+	# Range: 25 ~ 256
+	maxTicketCentersPerCraft = 64

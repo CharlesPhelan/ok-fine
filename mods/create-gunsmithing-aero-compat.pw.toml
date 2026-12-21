@@ -1,0 +1,13 @@
+name = "Create: Gunsmithing & Aeronautics Compat"
+filename = "create-gunsmithing-aero-compat-1.21.1-1.0.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "82a23981185bb011a9c8df5fd9b080a7807e5323"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10079282
+project-id = 1776200

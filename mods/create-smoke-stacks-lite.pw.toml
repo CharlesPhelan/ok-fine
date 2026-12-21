@@ -1,0 +1,13 @@
+name = "Create: Smoke Stacks - Lite"
+filename = "createsmokestacks-1.2.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "78f4c2050b84c2a9f71ddfde87fd328a1d94e6d2"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8537947
+project-id = 1631290

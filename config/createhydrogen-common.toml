@@ -1,0 +1,29 @@
+#Dihydrogene (H2)
+[dihydrogen]
+	#Probabilite (0.0 a 1.0) qu'un eclair tombant sur une source d'eau la transforme en dihydrogene. 0.4 = 40%.
+	# Default: 0.4
+	# Range: 0.0 ~ 1.0
+	lightningChance = 0.4
+
+#Moteur a dihydrogene. Stress total (SU) = stressCapacityPerRpm x rpm. Reference Create : roue a eau 32x8=256 SU, moteur a vapeur 1024x64=65536 SU.
+[engine]
+	#Vitesse de rotation produite (RPM).
+	# Default: 32
+	# Range: 1 ~ 256
+	rpm = 32
+	#Capacite de stress par RPM (SU/RPM). Total = ceci x rpm (32 x 512 = 16384 SU).
+	# Default: 512.0
+	# Range: 1.0 ~ 1000000.0
+	stressCapacityPerRpm = 512.0
+	#Dihydrogene consomme (mB) PAR TICK de fonctionnement (20 ticks = 1 s). Les decimales sont acceptees (ex 2.5).
+	# Default: 3.0
+	# Range: 0.05 ~ 10000.0
+	dihydrogenPerTick = 3.0
+	#Capacite du reservoir interne (mB).
+	# Default: 2000
+	# Range: 100 ~ 1000000
+	tankCapacity = 2000
+	#Ticks pendant lesquels le moteur continue de tourner apres un manque de carburant. Evite les saccades quand l'arrivee par tuyau se fait par a-coups (20 ticks = 1 s).
+	# Default: 10
+	# Range: 0 ~ 200
+	graceTicks = 10

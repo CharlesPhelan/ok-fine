@@ -1,0 +1,37 @@
+#Spotify login settings
+[spotify]
+	#Local port used for the login callback. The redirect URI in your Spotify app must be
+	#http://127.0.0.1:<port>/callback (only change this if the mod's owner tells you to)
+	# Default: 43827
+	# Range: 1024 ~ 65535
+	redirectPort = 43827
+
+#How the jukebox controls your Spotify
+[playback]
+	#Volume (0-100) used when you stand right next to the jukebox.
+	# Default: 70
+	# Range: 0 ~ 100
+	jukeboxVolume = 70
+	#Fade Spotify's volume with your distance from the jukebox.
+	proximityVolume = true
+	#Within this many blocks the music plays at full jukebox volume.
+	# Default: 6.0
+	# Range: 0.0 ~ 256.0
+	fullVolumeRadius = 6.0
+	#Beyond this many blocks the music is silent.
+	# Default: 40.0
+	# Range: 1.0 ~ 512.0
+	maxRadius = 40.0
+	#Multiply by Minecraft's Master and Jukebox/Note Blocks volume sliders.
+	followGameVolume = true
+	#Pause Spotify when the disc is removed, the jukebox breaks or you leave the world.
+	pauseOnLeave = true
+	#Multiplayer: when you walk up to another player's Spotify jukebox, play the same song
+	#on your own Spotify, in sync. Needs your own Spotify login (Premium).
+	listenAlong = true
+
+[visuals]
+	#Show 'Now Playing' above the hotbar when a jukebox starts a new song.
+	nowPlayingMessage = true
+	#Spawn note particles above the jukebox while music plays.
+	noteParticles = true

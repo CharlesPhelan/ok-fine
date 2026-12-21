@@ -63,6 +63,23 @@
     "entity": true,
     "entity_variant": true
   },
+  "jade": {
+    "coordinates.rel": false,
+    "registry_name.special": false,
+    "block_states": false,
+    "distance": false,
+    "block_face": false,
+    "coordinates": false,
+    "registry_name": "OFF",
+    "block_properties": false,
+    "mod_name": true
+  },
+  "cbcatfix": {
+    "individual_rocket": true
+  },
+  "balm": {
+    "jade": true
+  },
   "waterwheelbearing": {
     "wheel_bearing": true
   },
@@ -78,27 +95,17 @@
   "supplementaries": {
     "hat_stand": true
   },
-  "jade": {
-    "coordinates.rel": false,
-    "registry_name.special": false,
-    "block_states": false,
-    "distance": false,
-    "block_face": false,
-    "coordinates": false,
-    "registry_name": "OFF",
-    "block_properties": false,
-    "mod_name": true
-  },
   "waystones": {
     "waystone": true
-  },
-  "balm": {
-    "jade": true
   },
   "storagedrawers": {
     "display.stacklimit": true,
     "main": true,
     "display.content": true,
     "display.status": true
+  },
+  "pocket": {
+    "case_name": true,
+    "dummy_host": true
   }
 }

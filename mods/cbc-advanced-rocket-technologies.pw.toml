@@ -1,0 +1,13 @@
+name = "Create Big Cannons: Advanced Rocket Technologies"
+filename = "cbcatfix-1.2.0.85.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "b4063126ea0f83a02119ef52c7fcdc526234a20a"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10480777
+project-id = 1603954

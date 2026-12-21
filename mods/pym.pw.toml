@@ -1,0 +1,13 @@
+name = "Pym"
+filename = "pym-0.7.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/UcroN4fZ/versions/U4hbojOM/pym-0.7.1.jar"
+hash-format = "sha512"
+hash = "84dd8f30ec3f3032cdc8ea0d476434a89ee6de70a7edc639d728998bac2ad544c56220159abd7c1f277f01af3b60409ed30d6ebc15215167fc39020c3f898068"
+
+[update]
+[update.modrinth]
+mod-id = "UcroN4fZ"
+version = "U4hbojOM"

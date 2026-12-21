@@ -1,0 +1,13 @@
+name = "Custom Jukebox Discs"
+filename = "customjukeboxdiscs-1.21.1-0.5.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "a2c80d89b82974fa4cc7cb20ac91a08352805b5b"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9732146
+project-id = 1655476

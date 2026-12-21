@@ -1,0 +1,13 @@
+name = "Armor Durability HUD"
+filename = "armorhud-4.1-1.21.1-neoforge.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "6869535f2db526e9c3a3c139f859436ff12c0db6"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 6225015
+project-id = 1155218

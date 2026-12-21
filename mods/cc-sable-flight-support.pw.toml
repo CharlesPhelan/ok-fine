@@ -1,0 +1,13 @@
+name = "CC: Sable Flight Support"
+filename = "cc-sable-flight-support-1.0.1-neoforge-1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "29545aa8f20596580f5f3b10001278e4a2951363"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9658218
+project-id = 1802818

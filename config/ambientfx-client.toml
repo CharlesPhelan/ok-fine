@@ -1,0 +1,328 @@
+#Every Ambient FX effect. Each effect also has its own toggle.
+enabled = true
+
+#Moths, gnats and fireflies around blocks that emit light. Also embers from fire, lava and magma.
+[lamps]
+	#Particle clouds around nearby light sources. Independent of every other effect.
+	enabled = true
+	#Lights only grow their clouds at night. Set false to keep them all day.
+	nightOnly = true
+	#Particles emitted per lamp per emission. Raise for a denser cloud.
+	# Default: 1
+	# Range: 1 ~ 6
+	particleRate = 1
+	#How far a bug may stray from the middle of the light, in blocks.
+	# Default: 0.7
+	# Range: 0.4 ~ 2.0
+	radius = 0.7
+	#Most light sources that get a cloud at once. The manager removes the farthest when FPS drops.
+	# Default: 48
+	# Range: 1 ~ 96
+	maxAnchors = 48
+	#How far to look for emitting blocks around the player.
+	# Default: 36
+	# Range: 16 ~ 64
+	scanRadius = 36
+	#Faint smoke wisps curling up from torches and candles.
+	smokeWisps = true
+	#Crisp violet-white sparkles around amethyst, enchanting tables, end rods and beacons.
+	arcaneSparkles = true
+	#Lights draw what lives there: sparks in the Nether, soul wisps in soul sand valleys, violet wisps
+	#in the End, glowing gnats in lush caves, sculk motes in the deep dark, spores in mushroom fields.
+	biomeLights = true
+
+#Tiny crickets and springtails in short grass and fields at night.
+[hoppers]
+	enabled = true
+	#Restrict hoppers to the night. Off by default: a warm day is when grass moves.
+	nightOnly = false
+	#Spawn attempts per 10-tick pass. 1 is a quiet meadow; 3 is busy.
+	# Default: 1
+	# Range: 0 ~ 4
+	density = 1
+	#How far from the player hoppers are placed. They are a near-field detail; keep this modest.
+	# Default: 14
+	# Range: 6 ~ 48
+	radius = 14
+
+#Green leafhoppers on tall grass and flowers by day.
+[leafhoppers]
+	enabled = true
+	#Spawn attempts per 10-tick pass. They only appear where tall grass or flowers cover the ground.
+	# Default: 1
+	# Range: 0 ~ 4
+	density = 1
+	#How far from the player leafhoppers are placed.
+	# Default: 16
+	# Range: 8 ~ 48
+	radius = 16
+
+#Slow, blinking fireflies over grass at night.
+[fireflies]
+	enabled = true
+	#Spawn attempts per 10-tick pass.
+	# Default: 2
+	# Range: 0 ~ 4
+	density = 2
+	#How far from the player fireflies are placed.
+	# Default: 24
+	# Range: 8 ~ 48
+	radius = 24
+
+#Pollen and seed fluff drifting over grass and flowers by day.
+[pollen]
+	enabled = true
+	#Spawn attempts per 10-tick pass.
+	# Default: 1
+	# Range: 0 ~ 4
+	density = 1
+	#How far from the player pollen is placed.
+	# Default: 20
+	# Range: 8 ~ 48
+	radius = 20
+
+#Warm dust over deserts, badlands and savannas by day.
+[heatDust]
+	enabled = true
+	#Spawn attempts per 10-tick pass.
+	# Default: 1
+	# Range: 0 ~ 4
+	density = 1
+	#How far from the player heat dust is placed.
+	# Default: 24
+	# Range: 8 ~ 48
+	radius = 24
+
+#Cold glints over snow by day.
+[snow]
+	enabled = true
+	#Spawn attempts per 10-tick pass.
+	# Default: 4
+	# Range: 0 ~ 6
+	density = 4
+	#How far from the player snow sparkle is placed.
+	# Default: 12
+	# Range: 6 ~ 48
+	radius = 12
+
+#Pale dust motes around lights that are under a roof or underground.
+[caveDust]
+	enabled = true
+
+#Tree leaves falling and tumbling from the canopy. Cherry stays vanilla.
+[leaves]
+	enabled = true
+	#Spawn attempts per 10-tick pass.
+	# Default: 2
+	# Range: 0 ~ 4
+	density = 2
+	#How far from the player a leaf is picked from the canopy.
+	# Default: 24
+	# Range: 8 ~ 48
+	radius = 24
+
+#Dragonflies over still water in swamps, mangroves and jungles.
+[dragonflies]
+	enabled = true
+	#Spawn attempts per 10-tick pass near water.
+	# Default: 1
+	# Range: 0 ~ 3
+	density = 1
+	#How far from the player still water is looked for.
+	# Default: 20
+	# Range: 8 ~ 48
+	radius = 20
+
+#Pond skaters gliding across still open water by day, leaving faint ripples.
+[waterStriders]
+	enabled = true
+	#Spawn attempts per 10-tick pass near still water.
+	# Default: 1
+	# Range: 0 ~ 4
+	density = 1
+	#How far from the player still water is looked for.
+	# Default: 18
+	# Range: 8 ~ 48
+	radius = 18
+
+#Leaves and twigs drift on open water, especially under trees.
+[flotsam]
+	enabled = true
+	#Amount of floating leaves and twigs. Set to zero to disable.
+	# Default: 1
+	# Range: 0 ~ 4
+	density = 1
+	#Range in blocks around the player.
+	# Default: 16
+	# Range: 6 ~ 32
+	radius = 16
+
+#Splashes and foam at the pool, with low mist under taller waterfalls.
+[waterfallSpray]
+	enabled = true
+	#Amount of waterfall spray. Set to zero to disable.
+	# Default: 2
+	# Range: 0 ~ 4
+	density = 2
+	#Range in blocks around the player.
+	# Default: 16
+	# Range: 6 ~ 32
+	radius = 16
+
+#Small rings on still water exposed to rain. Thunderstorms bring more rings.
+[rainRipples]
+	enabled = true
+	#Amount of rain ripples. Set to zero to disable.
+	# Default: 2
+	# Range: 0 ~ 4
+	density = 2
+	#Range in blocks around the player.
+	# Default: 12
+	# Range: 6 ~ 32
+	radius = 12
+
+#Ripples behind boats and swimmers on open water.
+[wakes]
+	enabled = true
+	#Frequency of wake ripples. Faster movement leaves a fuller trail.
+	# Default: 2
+	# Range: 0 ~ 4
+	density = 2
+	#Maximum distance to nearby boats and swimmers.
+	# Default: 24
+	# Range: 8 ~ 32
+	radius = 24
+
+#Droplets forming on stone cave ceilings and splashing into ripples below.
+[caveDrips]
+	enabled = true
+	#Spawn attempts per 10-tick pass underground.
+	# Default: 2
+	# Range: 0 ~ 6
+	density = 2
+	#How far from the player cave ceilings are checked.
+	# Default: 14
+	# Range: 6 ~ 32
+	radius = 14
+
+#Butterflies wandering over flowers in meadows and flower forests by day.
+[butterflies]
+	enabled = true
+	#Spawn attempts per 30-tick pass over flower patches.
+	# Default: 1
+	# Range: 0 ~ 4
+	density = 1
+	#How far from the player a flower patch is looked for.
+	# Default: 16
+	# Range: 6 ~ 48
+	radius = 16
+
+#Tiny dark springtails hopping on snow in cold biomes by day.
+[snowFleas]
+	enabled = true
+	#Spawn attempts per 10-tick pass.
+	# Default: 1
+	# Range: 0 ~ 3
+	density = 1
+	#How far from the player snow is looked for.
+	# Default: 14
+	# Range: 6 ~ 48
+	radius = 14
+
+#Ground beetles walking the forest floor by day.
+[beetles]
+	enabled = true
+	#Spawn attempts per 10-tick pass.
+	# Default: 2
+	# Range: 0 ~ 4
+	density = 2
+	#How far from the player the forest floor is looked at.
+	# Default: 12
+	# Range: 6 ~ 48
+	radius = 12
+
+#Small mosquito swarms over wetlands at night.
+[mosquitoes]
+	enabled = true
+	#Spawn attempts per 10-tick pass; each attempt is a small swarm.
+	# Default: 2
+	# Range: 0 ~ 4
+	density = 2
+	#How far from the player a swarm is placed.
+	# Default: 14
+	# Range: 6 ~ 48
+	radius = 14
+
+#Pale spores drifting in dark forests, pale gardens and mushroom fields.
+[spores]
+	enabled = true
+	#Spawn attempts per 10-tick pass.
+	# Default: 2
+	# Range: 0 ~ 4
+	density = 2
+	#How far from the player spores are placed.
+	# Default: 14
+	# Range: 6 ~ 48
+	radius = 14
+
+#Pale teal motes rising slowly off sculk in the deep dark.
+[sculk]
+	enabled = true
+	#Spawn attempts per 10-tick pass. They only appear on sculk in the deep dark.
+	# Default: 2
+	# Range: 0 ~ 4
+	density = 2
+	#How far from the player sculk motes are placed.
+	# Default: 12
+	# Range: 6 ~ 48
+	radius = 12
+
+#Faint violet motes drifting over End stone and chorus in the End.
+[endMotes]
+	enabled = true
+	#Spawn attempts per 10-tick pass.
+	# Default: 2
+	# Range: 0 ~ 4
+	density = 2
+	#How far from the player End motes are placed.
+	# Default: 20
+	# Range: 8 ~ 48
+	radius = 20
+
+#Sparks and embers rising from fire, lava, magma and campfires.
+[embers]
+	#Embers are emitted by hot blocks. Fire and lava glow in every dimension.
+	enabled = true
+	#Embers emitted per hot block per emission.
+	# Default: 1
+	# Range: 1 ~ 3
+	particleRate = 1
+	#Most hot blocks that emit embers at once.
+	# Default: 16
+	# Range: 1 ~ 64
+	maxAnchors = 16
+
+#Weather response
+[weather]
+	#Stop fireflies and pollen where it is raining or snowing. Lamps, hoppers and embers are unaffected.
+	enabled = true
+
+#Biome air and wind
+[biomeAir]
+	#Wetter biomes get extra fireflies; jungles, flower forests and meadows get extra pollen.
+	enabled = true
+
+#One light daily wind; rain and storms strengthen it. Pollen and fireflies drift with it.
+[wind]
+	#A gentle wind that changes direction each day and strengthens with weather.
+	enabled = true
+
+#Compatibility with dedicated atmosphere mods
+[compat]
+	#Yield overlapping effects to Falling Leaves, Windy, Streams Reflowing, Wakes or Wakes Reforged when installed.
+	autoDisableOverlaps = true
+
+#Debugging
+[debug]
+	#Draw the Ambient FX status overlay in the top-left corner.
+	infoOverlay = false

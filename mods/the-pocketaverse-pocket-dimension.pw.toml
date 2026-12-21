@@ -1,0 +1,13 @@
+name = "The Pocketaverse - Pocket dimensions"
+filename = "pocketdimentions-10.1-neoforge-1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "4e6decedb9ec35b2797eec9e998aa80ccab74a18"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7378631
+project-id = 1340269

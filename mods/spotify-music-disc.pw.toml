@@ -1,0 +1,13 @@
+name = "Spotify Music Disc"
+filename = "spotifyjukebox-1.0.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "bdd549c88cfd0d2b6e139da22ded9f6e25515093"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10203337
+project-id = 1866268

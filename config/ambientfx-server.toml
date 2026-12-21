@@ -1,0 +1,39 @@
+#Allow Ambient FX effects for players on this server. False switches every effect off.
+enabled = true
+#Scales every player's effect density (1.0 = their own setting, 0.5 = half). Never raises it.
+# Default: 1.0
+# Range: 0.0 ~ 1.0
+densityScale = 1.0
+#Largest radius, in blocks, any effect may use around a player. Lower it on busy servers.
+# Default: 48
+# Range: 6 ~ 64
+maxRadius = 48
+
+#Each effect, allowed or not. A player can still turn an allowed effect off for themselves.
+[effects]
+	lamps = true
+	lampSmokeWisps = true
+	lampArcaneSparkles = true
+	embers = true
+	hoppers = true
+	leafhoppers = true
+	fireflies = true
+	pollen = true
+	heatDust = true
+	snow = true
+	caveDust = true
+	caveDrips = true
+	leaves = true
+	dragonflies = true
+	flotsam = true
+	waterfallSpray = true
+	rainRipples = true
+	wakes = true
+	waterStriders = true
+	butterflies = true
+	snowFleas = true
+	beetles = true
+	mosquitoes = true
+	spores = true
+	sculk = true
+	endMotes = true

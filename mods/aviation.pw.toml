@@ -1,0 +1,13 @@
+name = "Aviation"
+filename = "aviation-1.8.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "28fb0dddf00d9cfc7229aca0e20b4618ff1c09af"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9593893
+project-id = 1799637

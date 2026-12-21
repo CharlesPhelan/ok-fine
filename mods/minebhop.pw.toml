@@ -1,0 +1,13 @@
+name = "MINEBHOP"
+filename = "minebhop-neoforge-1.6.0-1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "0688536ee3213f354a1a8937ab438f31e92e290c"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10426418
+project-id = 1661915

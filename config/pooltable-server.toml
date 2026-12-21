@@ -1,0 +1,20 @@
+#How much aiming help the shooter sees on the cloth: FULL, LINE or OFF.
+#Allowed Values: FULL, LINE, OFF
+aimGuide = "FULL"
+#In practice (fewer than two seated players) anyone may move the cue ball.
+practiceBallInHand = true
+#Who may upload custom felt pictures to this server: EVERYONE, OPERATORS or NOBODY. Everyone sees what is uploaded.
+#Allowed Values: EVERYONE, OPERATORS, NOBODY
+feltUploads = "EVERYONE"
+#The biggest custom felt picture, in bytes (a PNG; bigger ones are refused).
+# Default: 4194304
+# Range: 65536 ~ 16777216
+feltMaxBytes = 4194304
+#The most custom felts this server keeps.
+# Default: 256
+# Range: 1 ~ 1024
+feltMaxCount = 256
+#The most custom felts one player may have uploaded.
+# Default: 32
+# Range: 1 ~ 1024
+feltPerPlayer = 32

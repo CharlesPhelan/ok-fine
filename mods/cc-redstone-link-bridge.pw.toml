@@ -1,0 +1,13 @@
+name = "CC: Redstone Link Bridge"
+filename = "ccredstonelinkbridge-neoforge-1.1.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "54108832b0a62f206fd11b52064380c549e94be8"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9573027
+project-id = 1506475

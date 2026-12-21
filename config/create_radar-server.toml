@@ -168,13 +168,6 @@ binocularRange = 512
 	permanentBreakChancePerSuccess = 0.019999999552965164
 
 #.
-#Sable cannon aim selection
-[sableCannonTargetingConfig]
-	#.
-	#When enabled, cannon targeting avoids blocks that are unbreakable.
-	damageableBlocksOnly = true
-
-#.
 #Configs for Sable radar monitor silhouettes
 [sableSilhouetteConfig]
 	#.

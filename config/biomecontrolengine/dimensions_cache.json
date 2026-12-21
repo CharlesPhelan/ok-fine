@@ -79,6 +79,7 @@
     "terralith:cave/andesite_caves": "minecraft:overworld",
     "minecraft:grove": "minecraft:overworld",
     "terralith:blooming_valley": "minecraft:overworld",
+    "pocketdimentions:pocket_dimention": "pocketdimentions",
     "terralith:hot_shrubland": "minecraft:overworld",
     "betternether:gravel_desert": "minecraft:the_nether",
     "minecraft:basalt_deltas": "minecraft:the_nether",
@@ -291,6 +292,7 @@
     "minecraft:the_end",
     "minecraft:the_nether",
     "aether",
-    "__unresolved__"
+    "__unresolved__",
+    "pocketdimentions"
   ]
 }

@@ -1308,6 +1308,13 @@
     "priority": false,
     "neighbors": []
   },
+  "pocketdimentions:pocket_dimention": {
+    "id": "pocketdimentions:pocket_dimention",
+    "size": 1.0,
+    "rarity": 1.0,
+    "priority": false,
+    "neighbors": []
+  },
   "quark:glimmering_weald": {
     "id": "quark:glimmering_weald",
     "size": 1.0,

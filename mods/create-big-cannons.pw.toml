@@ -1,13 +1,13 @@
 name = "Create Big Cannons"
-filename = "createbigcannons-5.11.4+mc.1.21.1.jar"
+filename = "createbigcannons-5.11.7+mc.1.21.1.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "36146112695c2603e320622600aab80b86dc85a6"
+hash = "c90ee0b2142e2c58d233e150cb3a24c7cb07eb2d"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 8169551
+file-id = 8303106
 project-id = 646668
