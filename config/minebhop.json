@@ -1,7 +1,7 @@
 {
   "enabled": true,
   "allowOnServers": false,
-  "hud": false,
+  "hud": true,
   "xpBarSpeed": false,
   "jumpStats": false,
   "preserveMomentumOnDamage": true,
@@ -18,7 +18,7 @@
   "surfaceFriction": 1.0,
   "duckSpeedMultiplier": 0.34,
   "crouchJump": true,
-  "bhopMode": "AUTO",
+  "bhopMode": "MANUAL",
   "enableBunnyHopping": true,
   "bhopSpeedCap": 1.2,
   "autoHopDelayTicks": 0,

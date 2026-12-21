@@ -2,7 +2,7 @@ hash-format = "sha256"
 
 [[files]]
 file = "config/DistantHorizons.toml"
-hash = "f366f78512580646c7c162d5e98656837a2eb1384e548aa8fa1f0b3d37e6c1f2"
+hash = "cd81f3855df43fe0926975909b45fd22d38b7b9f1ff87d9bae5011b76025db01"
 
 [[files]]
 file = "config/EasyMSC/attributes.json"
@@ -710,7 +710,7 @@ hash = "0b05a8814f09fead55b1901b7efab7d3ab87227ea3fc6b5e65a6197261832710"
 
 [[files]]
 file = "config/biomeswevegone/world_generation.json"
-hash = "4e644f8324221022aed71d39b3d56a6cd189d5bd3f67c4aa72b889fb208421da"
+hash = "6fb6ff3e2cb4d1c47431b2e9fb48090fd985e0b43777949ec0c346cda85e532d"
 
 [[files]]
 file = "config/blueprint-client.toml"
@@ -1130,7 +1130,7 @@ hash = "1dbb6f829ad6278d6e984aea06d0cdd852b1cbaf149fd5f93028c3545634a367"
 
 [[files]]
 file = "config/fabric/indigo-renderer.properties"
-hash = "9bad353559c0a93b05b2d0ac2dfb1e09f1f63479bbb74772d91a15f59dea4dc8"
+hash = "d93af0e30c376aeb7af1e47ad28598fc542eff04a38658de22587732caa7d704"
 
 [[files]]
 file = "config/fancytabsections-client.toml"
@@ -1206,7 +1206,7 @@ hash = "4d3264b58c502afaeca3f44e8d2db0843c54b8ba957afd21a2d450fe10dafefb"
 
 [[files]]
 file = "config/iris.properties"
-hash = "d203e59def1ef60b84a2a59a5d0b81be17f8beca0b4be56fd82a6b01e563bedf"
+hash = "2119b89bd36d12471e5e67d4a044cf6504f31402f06f684b183c9f93101b9147"
 
 [[files]]
 file = "config/iteminteractions-client.toml"
@@ -1318,7 +1318,7 @@ hash = "46f41bc157ac77f9a96b4a89a7652668cf910885e4fe868d46b42221377d4d35"
 
 [[files]]
 file = "config/minebhop.json"
-hash = "68f0b9c43d3e7f9be14c3225b67aed177d01d97b2eb8650614b31258d6afecf0"
+hash = "c13f740f1999457e2072fdaca4d4258c0212ea6c96eae629a077e84d196a5baf"
 
 [[files]]
 file = "config/monolib-common.toml"
@@ -1538,7 +1538,7 @@ hash = "497b33de51cb17ae64aa201aad490bff4e1ec726330351d29526b24b89d3c11f"
 
 [[files]]
 file = "config/scrolljump.properties"
-hash = "78b4095cf3604a4d0a58a870a6be54f26df676f9410bd9dbe98af49bb6fa681a"
+hash = "d7bfa7ff09d6d5e3a340a72cf24f11b64a9d2ea050150179e6466d734d121918"
 
 [[files]]
 file = "config/seeu-client.json"
