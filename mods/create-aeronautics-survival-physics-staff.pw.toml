@@ -1,0 +1,13 @@
+name = "Create Aeronautics: Survival Physics Staff"
+filename = "physics-staff-1.0.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "568362158a2db8e1207766f50b7ccc1c2dca9932"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8826086
+project-id = 1685244

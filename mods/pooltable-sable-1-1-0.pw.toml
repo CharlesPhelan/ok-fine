@@ -1,0 +1,13 @@
+name = "pooltable-sable-1.1.0"
+filename = "pooltable-sable-1.1.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "75114c671f28cb3e0194d3b1623e4fe73d3f0463"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 0
+project-id = -1

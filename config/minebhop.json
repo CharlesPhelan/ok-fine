@@ -1,5 +1,5 @@
 {
-  "enabled": true,
+  "enabled": false,
   "allowOnServers": false,
   "hud": true,
   "xpBarSpeed": false,
