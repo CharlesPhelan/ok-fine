@@ -1,0 +1,109 @@
+#Shape of the on-board announcement volume.
+#The box is aligned with the carriage and centred between its two coupling anchors.
+#Half length is measured along the direction of travel.
+[announcement]
+	#Half of the box length along the carriage axis, so 2x this value in total.
+	# Default: 10.0
+	# Range: 1.0 ~ 64.0
+	boxHalfLength = 10.0
+	#Distance to either side of the carriage that still hears the announcement.
+	# Default: 2.0
+	# Range: 0.0 ~ 16.0
+	boxHalfWidth = 2.0
+	#Height of the box above the carriage centre.
+	# Default: 4.0
+	# Range: 0.0 ~ 32.0
+	boxHeightUp = 4.0
+	#Depth of the box below the carriage centre.
+	# Default: 1.0
+	# Range: 0.0 ~ 32.0
+	boxHeightDown = 1.0
+	#Distance over which the volume fades out beyond the lateral edge.
+	#Keep this small: it defines how far past 'boxHalfWidth' the announcement is
+	#still faintly audible.
+	# Default: 0.25
+	# Range: 0.0 ~ 8.0
+	fadeLateral = 0.25
+	#Distance over which the volume fades out beyond the front and rear ends.
+	# Default: 1.5
+	# Range: 0.0 ~ 16.0
+	fadeLongitudinal = 1.5
+	#Distance over which the volume fades out above and below the box.
+	# Default: 1.0
+	# Range: 0.0 ~ 16.0
+	fadeVertical = 1.0
+
+#How the server finds listeners. The packet goes out as a sphere; the client
+#decides from the announcement box whether the sound is audible at all.
+[delivery]
+	#Server side delivery radius. Should be larger than the announcement box so a
+	#player who enters the box while the announcement is already running still
+	#joins it in progress.
+	# Default: 16.0
+	# Range: 1.0 ~ 128.0
+	deliveryRadius = 16.0
+	#Reference distance of the plain spherical falloff used when no carriage
+	#orientation is available, for example the platform broadcaster.
+	# Default: 2.0
+	# Range: 0.5 ~ 16.0
+	referenceDistance = 2.0
+
+#Schedule triggered announcements.
+[broadcast]
+	#The same announcement does not fire again on the same train within this many ticks.
+	# Default: 20
+	# Range: 0 ~ 200
+	triggerCooldownTicks = 20
+	#Upper bound of the de-duplication table; it is cleared when it grows past this.
+	# Default: 256
+	# Range: 16 ~ 4096
+	triggerGuardLimit = 256
+
+#Platform broadcaster block.
+[platform]
+	#Hearing radius of a newly placed platform broadcaster.
+	# Default: 16.0
+	# Range: 1.0 ~ 128.0
+	defaultRadius = 16.0
+	#Upper limit of the repeat interval that can be dialled in the block's screen.
+	# Default: 3600
+	# Range: 0 ~ 86400
+	maxCycleSeconds = 3600
+	#Step size of that repeat interval.
+	# Default: 5
+	# Range: 1 ~ 60
+	cycleStepSeconds = 5
+
+#Schedule condition that drives the train doors.
+[doors]
+	#How many blocks away from the track a station door may be for the door
+	#controller to open and close it together with the train doors.
+	# Default: 2
+	# Range: 0 ~ 8
+	stationDoorScanRadius = 2
+	#Upper limit of the door-open duration that can be dialled in the condition GUI.
+	# Default: 120
+	# Range: 1 ~ 600
+	maxWaitSeconds = 120
+
+#Audio pack synchronisation between server and client.
+[sync]
+	#Size of one configuration-phase audio chunk in KiB.
+	#Increase it for faster joins on very large packs, decrease it for small
+	#network buffers. Both sides must agree.
+	# Default: 900
+	# Range: 64 ~ 4096
+	audioChunkKiB = 900
+
+#Client side playback. Announcements are mixed outside the vanilla sound
+#engine, so the game's volume sliders have to be applied here.
+[client]
+	#Follow the Minecraft volume sliders. The master slider and the Neutral
+	#category are multiplied into every announcement, so muting the game mutes
+	#the announcements too.
+	respectGameVolume = true
+	#Extra multiplier applied on top of the game volume. Useful when the
+	#broadcast recordings are louder or quieter than the rest of the game.
+	# Default: 1.0
+	# Range: 0.0 ~ 4.0
+	gameVolumeScale = 1.0

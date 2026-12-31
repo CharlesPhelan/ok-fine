@@ -1,0 +1,13 @@
+name = "Create: StationBroadcast"
+filename = "create_stationbroadcast-neoforge-1.21.1-2.5.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "a793e7a6ad07de511278d81a1ff40ab5beb5e229"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10240473
+project-id = 1839100

@@ -1,0 +1,13 @@
+name = "broadcast-sable-1.0.0"
+filename = "broadcast-sable-1.0.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "4657c48d2ed1f8d7c8614734506cfb5234e7fa28"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 0
+project-id = -1

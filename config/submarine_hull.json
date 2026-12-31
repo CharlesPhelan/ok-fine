@@ -829,6 +829,94 @@
     "maxWaterDepth": 71,
     "implosionChance": 0.31137055
   },
+  "alconautics:coil_condenser": {
+    "maxWaterDepth": 76,
+    "implosionChance": 0.31137055
+  },
+  "alconautics:condenser_base": {
+    "maxWaterDepth": 76,
+    "implosionChance": 0.31137055
+  },
+  "alconautics:distillation_head": {
+    "maxWaterDepth": 76,
+    "implosionChance": 0.31137055
+  },
+  "alconautics:distillation_tank": {
+    "maxWaterDepth": 76,
+    "implosionChance": 0.31137055
+  },
+  "alconautics:dry_chamber": {
+    "maxWaterDepth": 76,
+    "implosionChance": 0.31137055
+  },
+  "alconautics:fruit_mash_liquid": {
+    "maxWaterDepth": 400,
+    "implosionChance": 0.05
+  },
+  "alconautics:fruit_moonshine_liquid": {
+    "maxWaterDepth": 400,
+    "implosionChance": 0.05
+  },
+  "alconautics:fruit_moonshine_long_liquid": {
+    "maxWaterDepth": 400,
+    "implosionChance": 0.05
+  },
+  "alconautics:fruit_moonshine_strong_liquid": {
+    "maxWaterDepth": 400,
+    "implosionChance": 0.05
+  },
+  "alconautics:grain_mash_liquid": {
+    "maxWaterDepth": 400,
+    "implosionChance": 0.05
+  },
+  "alconautics:grain_moonshine_aged_liquid": {
+    "maxWaterDepth": 400,
+    "implosionChance": 0.05
+  },
+  "alconautics:grain_moonshine_liquid": {
+    "maxWaterDepth": 400,
+    "implosionChance": 0.05
+  },
+  "alconautics:grain_moonshine_long_liquid": {
+    "maxWaterDepth": 400,
+    "implosionChance": 0.05
+  },
+  "alconautics:grain_moonshine_strong_liquid": {
+    "maxWaterDepth": 400,
+    "implosionChance": 0.05
+  },
+  "alconautics:moonshine_bottle": {
+    "maxWaterDepth": 28,
+    "implosionChance": 0.55876356
+  },
+  "alconautics:sugar_mash_liquid": {
+    "maxWaterDepth": 400,
+    "implosionChance": 0.05
+  },
+  "alconautics:sugar_moonshine_liquid": {
+    "maxWaterDepth": 400,
+    "implosionChance": 0.05
+  },
+  "alconautics:sugar_moonshine_long_liquid": {
+    "maxWaterDepth": 400,
+    "implosionChance": 0.05
+  },
+  "alconautics:sugar_moonshine_strong_liquid": {
+    "maxWaterDepth": 400,
+    "implosionChance": 0.05
+  },
+  "alconautics:tincture_bottles": {
+    "maxWaterDepth": 28,
+    "implosionChance": 0.55876356
+  },
+  "alconautics:vegetable_mash_liquid": {
+    "maxWaterDepth": 400,
+    "implosionChance": 0.05
+  },
+  "alconautics:vegetable_moonshine_liquid": {
+    "maxWaterDepth": 400,
+    "implosionChance": 0.05
+  },
   "alexsmobs:banana_peel": {
     "maxWaterDepth": 18,
     "implosionChance": 0.57176787
@@ -11313,6 +11401,102 @@
     "maxWaterDepth": 77,
     "implosionChance": 0.27459225
   },
+  "broadcaststation:auto_ticker": {
+    "maxWaterDepth": 57,
+    "implosionChance": 0.43337092
+  },
+  "broadcaststation:broadcast_receiver": {
+    "maxWaterDepth": 64,
+    "implosionChance": 0.39013878
+  },
+  "broadcaststation:cable_connector": {
+    "maxWaterDepth": 40,
+    "implosionChance": 0.5344535
+  },
+  "broadcaststation:camera": {
+    "maxWaterDepth": 57,
+    "implosionChance": 0.43337092
+  },
+  "broadcaststation:ceiling_mic": {
+    "maxWaterDepth": 46,
+    "implosionChance": 0.50122136
+  },
+  "broadcaststation:computer": {
+    "maxWaterDepth": 57,
+    "implosionChance": 0.43337092
+  },
+  "broadcaststation:desk_mic": {
+    "maxWaterDepth": 46,
+    "implosionChance": 0.50122136
+  },
+  "broadcaststation:field_transmitter": {
+    "maxWaterDepth": 64,
+    "implosionChance": 0.39013878
+  },
+  "broadcaststation:mc_player": {
+    "maxWaterDepth": 57,
+    "implosionChance": 0.43337092
+  },
+  "broadcaststation:multi_connector_2": {
+    "maxWaterDepth": 42,
+    "implosionChance": 0.52299964
+  },
+  "broadcaststation:multi_connector_4": {
+    "maxWaterDepth": 44,
+    "implosionChance": 0.5119372
+  },
+  "broadcaststation:on_air_sign": {
+    "maxWaterDepth": 30,
+    "implosionChance": 0.4806853
+  },
+  "broadcaststation:portable_transmitter": {
+    "maxWaterDepth": 57,
+    "implosionChance": 0.43337092
+  },
+  "broadcaststation:relay_station": {
+    "maxWaterDepth": 57,
+    "implosionChance": 0.43337092
+  },
+  "broadcaststation:sound_mixer": {
+    "maxWaterDepth": 57,
+    "implosionChance": 0.43337092
+  },
+  "broadcaststation:studio_timer": {
+    "maxWaterDepth": 52,
+    "implosionChance": 0.46115425
+  },
+  "broadcaststation:tape_workbench": {
+    "maxWaterDepth": 57,
+    "implosionChance": 0.43337092
+  },
+  "broadcaststation:transmitter": {
+    "maxWaterDepth": 57,
+    "implosionChance": 0.43337092
+  },
+  "broadcaststation:tv": {
+    "maxWaterDepth": 57,
+    "implosionChance": 0.43337092
+  },
+  "broadcaststation:tv_antenna": {
+    "maxWaterDepth": 46,
+    "implosionChance": 0.50122136
+  },
+  "broadcaststation:vcr": {
+    "maxWaterDepth": 57,
+    "implosionChance": 0.43337092
+  },
+  "broadcaststation:video_switcher": {
+    "maxWaterDepth": 57,
+    "implosionChance": 0.43337092
+  },
+  "broadcaststation:wireless_camera": {
+    "maxWaterDepth": 57,
+    "implosionChance": 0.43337092
+  },
+  "broadcaststation:wireless_mic": {
+    "maxWaterDepth": 46,
+    "implosionChance": 0.50122136
+  },
   "cataclysm:abyssal_egg": {
     "maxWaterDepth": 91,
     "implosionChance": 0.2197415
@@ -19121,6 +19305,30 @@
     "maxWaterDepth": 46,
     "implosionChance": 0.50122136
   },
+  "create_stationbroadcast:broadcast_console": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "create_stationbroadcast:broadcast_host": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "create_stationbroadcast:horn_speaker": {
+    "maxWaterDepth": 64,
+    "implosionChance": 0.38637057
+  },
+  "create_stationbroadcast:intercom_speaker": {
+    "maxWaterDepth": 64,
+    "implosionChance": 0.38637057
+  },
+  "create_stationbroadcast:speaker": {
+    "maxWaterDepth": 64,
+    "implosionChance": 0.38637057
+  },
+  "create_stationbroadcast:wall_horn_speaker": {
+    "maxWaterDepth": 64,
+    "implosionChance": 0.38637057
+  },
   "create_submarine:arresting_hook": {
     "maxWaterDepth": 101,
     "implosionChance": 0.15540898
@@ -25909,6 +26117,46 @@
     "maxWaterDepth": 64,
     "implosionChance": 0.390409
   },
+  "createrailwaysnavigator:advanced_display": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "createrailwaysnavigator:advanced_display_block": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "createrailwaysnavigator:advanced_display_half_panel": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "createrailwaysnavigator:advanced_display_panel": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "createrailwaysnavigator:advanced_display_slab": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "createrailwaysnavigator:advanced_display_sloped": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "createrailwaysnavigator:advanced_display_small": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "createrailwaysnavigator:navigator_lectern": {
+    "maxWaterDepth": 45,
+    "implosionChance": 0.3497237
+  },
+  "createrailwaysnavigator:penalty_anchor": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "createrailwaysnavigator:train_station_clock": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
   "createsmokestacks:large_smoke_stack": {
     "maxWaterDepth": 77,
     "implosionChance": 0.30540898
@@ -32308,6 +32556,10 @@
   "dndesires:yellow_bore_block": {
     "maxWaterDepth": 400,
     "implosionChance": 0.05
+  },
+  "dragonlib:dragon": {
+    "maxWaterDepth": 52,
+    "implosionChance": 0.43337092
   },
   "electroenergetics:accumulator": {
     "maxWaterDepth": 68,
@@ -45160,6 +45412,42 @@
   "quark:yellow_stool": {
     "maxWaterDepth": 23,
     "implosionChance": 0.57176787
+  },
+  "railway_operations:cr400bf_door": {
+    "maxWaterDepth": 101,
+    "implosionChance": 0.15540898
+  },
+  "railway_operations:crh2a_door": {
+    "maxWaterDepth": 101,
+    "implosionChance": 0.15540898
+  },
+  "railway_operations:ghost_seat": {
+    "maxWaterDepth": 23,
+    "implosionChance": 0.5344535
+  },
+  "railway_operations:ghost_seat_full": {
+    "maxWaterDepth": 23,
+    "implosionChance": 0.5344535
+  },
+  "railway_operations:metro_door": {
+    "maxWaterDepth": 101,
+    "implosionChance": 0.15540898
+  },
+  "railway_operations:metro_door_v2": {
+    "maxWaterDepth": 101,
+    "implosionChance": 0.15540898
+  },
+  "railway_operations:metro_half_door": {
+    "maxWaterDepth": 101,
+    "implosionChance": 0.15540898
+  },
+  "railway_operations:platform_broadcast": {
+    "maxWaterDepth": 27,
+    "implosionChance": 0.5344535
+  },
+  "railway_operations:tarindoor_door": {
+    "maxWaterDepth": 101,
+    "implosionChance": 0.15540898
   },
   "rha:hardsteel_4bo": {
     "maxWaterDepth": 103,

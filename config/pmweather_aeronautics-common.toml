@@ -3,7 +3,7 @@
 	#Minimum PMWeather wind-vector magnitude before effects are applied. This stays in PMWeather/mph-style units even though physics wind is converted internally.
 	# Default: 0.0
 	# Range: 0.0 ~ 300.0
-	windThreshold = 0.0
+	windThreshold = 300.0
 	#Allow ProtoManly's Weather native tornadic wind vectors, including their real vertical component, in sampled wind.
 	enableTornadoSuction = true
 

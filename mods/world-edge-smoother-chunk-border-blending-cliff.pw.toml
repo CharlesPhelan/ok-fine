@@ -1,0 +1,13 @@
+name = "World Edge Smoother - Chunk Border Blending & Cliff Fixer 🏞️"
+filename = "world-edge-smoother-neoforge-0.9.0-beta.3-mc1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "50d1bc304c240c5e38bcf8b6e737cc517c091123"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10533118
+project-id = 1806080

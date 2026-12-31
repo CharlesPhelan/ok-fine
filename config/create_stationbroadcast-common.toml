@@ -1,0 +1,128 @@
+[detection]
+	#Remaining track distance (in blocks/meters) at which the 'approaching' announcement is triggered.
+	# Default: 48.0
+	# Range: 1.0 ~ 100000.0
+	approachDistance = 48.0
+	#Seconds before arrival at which the 'approaching' announcement fires (uses CRN ETA).
+	#This is the primary trigger; approachDistance is only used when CRN has no ETA data.
+	# Default: 45
+	# Range: 1 ~ 3600
+	approachEtaSeconds = 45
+	#Train speed below which a train is considered stopped (used to debounce arrival).
+	# Default: 0.05
+	# Range: 0.0 ~ 1.0
+	arrivedSpeedThreshold = 0.05
+	#How many ticks (20 tps) a train must wait at a signal before the 'signal wait' informational announcement fires. Set 0 to disable.
+	# Default: 200
+	# Range: 0 ~ 72000
+	signalWaitTicks = 200
+	#How many ticks a train must dwell on a schedule-condition wait before the 'schedule wait' announcement fires. Set 0 to disable.
+	# Default: 300
+	# Range: 0 ~ 72000
+	scheduleWaitTicks = 300
+	#How many ticks waiting at a signal count as a 'delay' (formal delay announcement). Set 0 to disable.
+	# Default: 600
+	# Range: 0 ~ 72000
+	delayWaitTicks = 600
+	#Minimum ticks between two delay announcements for the same cause.
+	# Default: 6000
+	# Range: 0 ~ 72000
+	delayCooldownTicks = 6000
+	#Minimum ticks between repeated signal-wait / schedule-wait announcements.
+	# Default: 3600
+	# Range: 0 ~ 72000
+	eventCooldownTicks = 3600
+
+[announcement]
+	#Language code used by templates via the {lang} placeholder. Examples: 'zh', 'ja', 'en'.
+	language = "zh"
+	#Legacy sound path template (kept for compat). Placeholders: {lang}, {station}.
+	approachSoundTemplate = "{lang}/approach_{station}"
+	#Legacy sound path template (kept for compat). Placeholders: {lang}, {station}.
+	arrivedSoundTemplate = "{lang}/arrived_{station}"
+	#Default announcement volume (0.0 - 10.0). Per-speaker overrides TBD.
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	volume = 1.0
+	#Default announcement pitch.
+	# Default: 1.0
+	# Range: 0.5 ~ 2.0
+	pitch = 1.0
+
+[audioRepo]
+	#=== Live-Typesetting Remote Audio ===
+	#Set audioRepoBaseUrl to the root of any static-HTTP host (Gitea raw, GitHub raw, R2/OSS, LAN nginx) that
+	#stores one WAV per token. The client downloads missing tokens in the background (never blocking playback)
+	#and caches them under audioCacheDir so restarting the game keeps them. Set baseUrl to '' to disable.
+	#Base URL of the audio repo. Examples:
+	#  Gitea:        https://gitea.example.com/acme/audio-zh/raw
+	#  GitHub raw:   https://raw.githubusercontent.com/acme/audio-pack
+	#  Cloudflare R2: https://audio.example.com (no bucket path in base)
+	#  Local LAN:    http://192.168.1.100:8080/audio
+	audioRepoBaseUrl = ""
+	#Branch / sub-path segment inserted via {branch} in the URL template below.
+	audioRepoBranch = "main"
+	#URL template per token. Supported placeholders: {base} {branch} {lang} {category} {token} {ext}.
+	#  {category} is auto-inferred from the token name and matches one of:
+	#     Music  – music-/bgm-/ost-/jingle- prefix
+	#     Voice  – zh-/ja-/en-/other spoken fragments (default)
+	#     Beep   – ksts, fc*, door*, bell*, chime*, ding*
+	#     Station– tokens with CJK kanji (typical station names)
+	#  Default (upload the 4 folders Music/Voice/Beep/Station directly):
+	#        {base}/{branch}/{category}/{token}.{ext}
+	#  Flat bucket (no branch):  {base}/{category}/{token}.{ext}
+	#  Per-language packs:       {base}/{branch}/{lang}/{category}/{token}.{ext}
+	audioFileUrlTemplate = "{base}/{branch}/{category}/{token}.{ext}"
+	#Local folder (relative to the run dir) where downloaded tokens are cached permanently.
+	audioCacheDir = "config/trainbroadcast/cache/audio"
+	#HTTP connect/read timeout in seconds per token download.
+	# Default: 15
+	# Range: 1 ~ 300
+	downloadTimeoutSec = 15
+	#Max concurrent downloads. 2 is usually enough; raise to 4-8 on very fast connections.
+	# Default: 2
+	# Range: 1 ~ 16
+	downloadParallelism = 2
+	#Scan referenced tokens from station JSONs at startup and prefetch anything missing in the background.
+	downloadAutoPrefetch = true
+
+[speaker]
+	#How many ticks the speaker LED stays red after an announcement.
+	# Default: 60
+	# Range: 10 ~ 400
+	activeTicks = 60
+	#Hearing radius (in blocks) of a single speaker. A larger radius lets you cover the same
+	#area with fewer speakers, which reduces server load. Server-side only.
+	#Inside the radius the announcement volume fades linearly with distance:
+	#loudest next to the speaker and silent at the radius edge.
+	# Default: 20.0
+	# Range: 4.0 ~ 256.0
+	range = 20.0
+	#Safety cap on how many speakers a single announcement may trigger at once.
+	#0 = unlimited (default). When set, only the first N speakers of an announcement play,
+	#bounding the burst on servers with a very large number of speakers.
+	# Default: 0
+	# Range: 0 ~ 1000000
+	maxPerAnnouncement = 0
+
+[audio]
+	#Root directory of local announcement audio. Scanned sub-dirs:
+	#    custom/               player override (highest priority)
+	#    cache/                HTTP cache (managed automatically)
+	#    Music/ Voice/ Beep/ Station/   pack defaults (Music lowest, Station highest within pack)
+	audioDir = "config/trainbroadcast/audio"
+	#Optional line name used via the {line} placeholder. Leave empty to skip line announcements.
+	lineName = ""
+
+[events]
+	#Global on/off toggles for each announcement event type.
+	approaching = true
+	arrival = true
+	departure = true
+	delay_signal = true
+	signal_wait = true
+	schedule_wait = true
+	schedule_complete = true
+	transit_status = true
+	end_of_tracks = true
+	derailment = true
