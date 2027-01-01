@@ -98,6 +98,10 @@
   "waystones": {
     "waystone": true
   },
+  "createthrusters": {
+    "smart_battery_energy": true,
+    "thruster_resources": true
+  },
   "storagedrawers": {
     "display.stacklimit": true,
     "main": true,

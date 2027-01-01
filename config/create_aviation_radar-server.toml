@@ -1,0 +1,223 @@
+#Rotor aerodynamics (blade-element / momentum theory)
+[physics]
+	#Global thrust multiplier (1.0 = calibrated so a 4-blade, 6-block, 64 RPM rotor at 10 deg lifts ~400 Sable force units).
+	# Default: 1.0
+	# Range: 0.01 ~ 50.0
+	thrustScale = 1.0
+	#Rotor reaction (yaw) torque multiplier. 0 = tail/coaxial yaw only (default, matches original Swash); raise (e.g. 0.22) for torque-induced main rotor spin.
+	# Default: 0.0
+	# Range: 0.0 ~ 5.0
+	reactionTorqueScale = 0.0
+	#Rotor inertia: time constant (s) for rotor RPM to follow the Create shaft speed.
+	# Default: 1.5
+	# Range: 0.05 ~ 20.0
+	rotorSpoolSeconds = 1.5
+	#Blade section lift-curve slope (per radian).
+	# Default: 5.7
+	# Range: 1.0 ~ 7.0
+	liftSlope = 5.7
+	#Blade loading CT/sigma at which the rotor stalls.
+	# Default: 0.13
+	# Range: 0.05 ~ 0.3
+	stallLoading = 0.13
+	#Blade profile drag coefficient Cd0.
+	# Default: 0.011
+	# Range: 0.0 ~ 0.1
+	profileDrag = 0.011
+	#Hub moment per unit thrust*radius*tilt (0 = teetering, 0.55 = crisp hingeless helicopter pitch/roll authority).
+	# Default: 0.55
+	# Range: 0.0 ~ 2.0
+	hubStiffness = 0.55
+	#Disc tilt reached per degree of cyclic (1.0 = full).
+	# Default: 1.0
+	# Range: 0.1 ~ 2.0
+	flappingResponse = 1.0
+	#Extra thrust when hovering within one rotor diameter of the ground.
+	groundEffect = true
+	#Reduced induced power (more thrust) in forward flight.
+	translationalLift = true
+	#Legacy torque stress coefficient (retained for config compatibility; v3.3.0 uses geometry-anchored rotorStressPerBladeBlock + rotorAeroLoadFactor).
+	# Default: 0.02
+	# Range: 0.0 ~ 10.0
+	stressPerTorque = 0.02
+	#Minimum stress impact (su/RPM) of an active rotor.
+	# Default: 1.0
+	# Range: 0.0 ~ 256.0
+	minStressImpact = 1.0
+	#Upper cap on rotor stress impact (su/RPM).
+	# Default: 128.0
+	# Range: 0.0 ~ 1024.0
+	maxStressImpact = 128.0
+	#Thrust of a standing Pusher Propeller at 128 RPM and full power, in Sable force units.
+	# Default: 400.0
+	# Range: 0.0 ~ 10000.0
+	pusherThrust = 400.0
+	#Create stress impact (su/RPM) of an idling Pusher Propeller.
+	# Default: 4.0
+	# Range: 0.0 ~ 256.0
+	pusherBaseStress = 4.0
+	#Extra Create stress impact (su/RPM) of a Pusher Propeller at full power.
+	# Default: 12.0
+	# Range: 0.0 ~ 256.0
+	pusherLoadStress = 12.0
+	#Base Create stress impact (su/RPM) for rotor hub/gearbox drive overhead.
+	# Default: 2.0
+	# Range: 0.0 ~ 256.0
+	rotorBearingBaseStress = 2.0
+	#Create stress impact (su/RPM) added per 8px-chord equivalent rotor blade block (scales cleanly with blade count, length & chord like Aeronautics).
+	# Default: 1.25
+	# Range: 0.0 ~ 64.0
+	rotorStressPerBladeBlock = 1.25
+	#RPM-invariant aerodynamic load multiplier (+0% flat pitch -> +50% at rated hover torque -> up to +75% at stall, avoiding RPM^3 overstress cliffs).
+	# Default: 0.5
+	# Range: 0.0 ~ 4.0
+	rotorAeroLoadFactor = 0.5
+	#Rotor downwash pushes entities below the rotor.
+	rotorWash = true
+	#What happens when turning blades hit terrain. OFF: nothing. LOSE_LIFT: the rotor loses thrust until it has stood still for 5 seconds. BREAK: blade blocks snap off, and a compact rotor breaks after four hits.
+	#Allowed Values: OFF, LOSE_LIFT, BREAK
+	bladeStrikes = "OFF"
+	#Hard crashes and overload wear out rotors, which costs up to 60% of their lift. A blade that hits terrain is damaged a bit more with every hit, until a piece snaps off; this replaces bladeStrikes. Repair a stopped rotor or a damaged blade by right-clicking it with Iron Sheets.
+	rotorWear = false
+
+#Flight Computer controllers
+[flightComputer]
+	# Default: 2.0
+	# Range: 0.0 ~ 20.0
+	sasAttitudeGain = 2.0
+	# Default: 1.1
+	# Range: 0.0 ~ 20.0
+	sasRateGain = 1.1
+	# Default: 0.4
+	# Range: 0.0 ~ 10.0
+	altitudeP = 0.4
+	# Default: 0.08
+	# Range: 0.0 ~ 5.0
+	altitudeI = 0.08
+	# Default: 0.65
+	# Range: 0.0 ~ 10.0
+	altitudeD = 0.65
+	# Default: 0.04
+	# Range: 0.0 ~ 5.0
+	headingP = 0.04
+	# Default: 0.08
+	# Range: 0.0 ~ 5.0
+	headingD = 0.08
+	# Default: 0.1
+	# Range: 0.0 ~ 5.0
+	positionP = 0.1
+	# Default: 0.35
+	# Range: 0.0 ~ 5.0
+	positionD = 0.35
+	# Default: 20.0
+	# Range: 1.0 ~ 60.0
+	maxBankDeg = 20.0
+	# Default: 20.0
+	# Range: 1.0 ~ 60.0
+	maxPitchDeg = 20.0
+	#blocks/second
+	# Default: 6.0
+	# Range: 0.5 ~ 50.0
+	maxClimbRate = 6.0
+	#deg/second
+	# Default: 45.0
+	# Range: 1.0 ~ 360.0
+	maxYawRateDeg = 45.0
+	#Top speed of the waypoint autopilot in blocks/second.
+	# Default: 14.0
+	# Range: 2.0 ~ 60.0
+	navCruiseSpeed = 14.0
+	#Height the waypoint autopilot keeps above the ground ahead, in blocks.
+	# Default: 15.0
+	# Range: 4.0 ~ 100.0
+	navTerrainClearance = 15.0
+	# Default: 16
+	# Range: 1 ~ 64
+	maxLinkedRotors = 16
+	#Max distance (blocks) between a computer or ATC Tower Radio and a linked block.
+	# Default: 64
+	# Range: 4 ~ 512
+	linkRange = 64
+
+#Cargo Winch
+[cargoWinch]
+	#Longest cable of a Cargo Winch, in blocks.
+	# Default: 48.0
+	# Range: 4.0 ~ 128.0
+	winchCableLength = 48.0
+	#Speed of the winch cable in blocks/second.
+	# Default: 3.0
+	# Range: 0.5 ~ 20.0
+	winchSpeed = 3.0
+
+#Unlimited Rotating Radar & ATC VHF Radio (Simple Voice Chat)
+[radarAndAtc]
+	#Detection range (blocks) added by each connected radar dish/panel block (radar_core adds 0 base range; no maximum block limit).
+	# Default: 20
+	# Range: 1 ~ 500
+	radarRangePerBlock = 20
+	#Max distance (blocks) between a Radar Data Link on a Radar Bearing and its linked Radar Monitor.
+	# Default: 128
+	# Range: 8 ~ 1024
+	radarDataLinkRange = 128
+	#Create stress impact (su/RPM) of a disassembled/empty Radar Bearing.
+	# Default: 1.0
+	# Range: 0.0 ~ 256.0
+	radarBearingIdleStress = 1.0
+	#Base Create stress impact (su/RPM) of an assembled Radar Bearing (Core + turntable drive).
+	# Default: 2.0
+	# Range: 0.0 ~ 256.0
+	radarBearingStressImpact = 2.0
+	#Extra Create stress impact (su/RPM) per assembled radar dish/panel block.
+	# Default: 0.25
+	# Range: 0.0 ~ 64.0
+	radarStressPerBlock = 0.25
+	#Upper cap on Radar Bearing stress impact (su/RPM) for giant radar arrays.
+	# Default: 128.0
+	# Range: 1.0 ~ 1024.0
+	radarBearingMaxStress = 128.0
+	#Pickup/listening radius (blocks) around an ATC Tower Radio desk console.
+	# Default: 10.0
+	# Range: 2.0 ~ 32.0
+	atcTowerVoiceRange = 10.0
+	#Pickup/listening radius (blocks) around a Cockpit Aircraft Radio.
+	# Default: 12.0
+	# Range: 2.0 ~ 32.0
+	atcAircraftVoiceRange = 12.0
+	#Max range (blocks) for ATC Tower-to-Tower interphone/hotline calls in the same dimension (0 = unlimited landline/interphone range).
+	# Default: 0
+	# Range: 0 ~ 100000
+	atcTowerIntercomRange = 0
+	#Skip radio relay when speaker and listener are already closer than this many blocks (avoids double proximity echo).
+	# Default: 12.0
+	# Range: 0.0 ~ 64.0
+	atcLocalProximitySkipDistance = 12.0
+	#Seconds before an unanswered ATC incoming call automatically times out.
+	# Default: 30
+	# Range: 5 ~ 180
+	atcCallRingTimeoutSeconds = 30
+
+#Optional Create Big Cannons Auto-Tracking & Fire Control (v3.5.0)
+[fireControl]
+	#Create stress impact (su/RPM) for Cannon Auto-Yaw and Auto-Pitch servo controllers.
+	# Default: 4.0
+	# Range: 0.0 ~ 256.0
+	cannonControllerStressImpact = 4.0
+	#Maximum number of Create Big Cannons mounts that a single Fire Control Console can slave simultaneously.
+	# Default: 8
+	# Range: 1 ~ 32
+	fcsMaxLinkedMounts = 8
+	#Angular lock threshold (degrees) for both yaw and pitch before FCS reports LCK and allows Auto-Fire.
+	# Default: 1.5
+	# Range: 0.1 ~ 15.0
+	fcsLockToleranceDeg = 1.5
+	#If true, Auto-Fire checks for a clear line-of-sight from the cannon pivot toward the target before firing.
+	fcsRequireLineOfSight = true
+	#Turret tracking slew speed in degrees per tick per RPM (0.05 = |RPM| / 20 deg/tick, matching Create: Radar).
+	# Default: 0.05
+	# Range: 0.005 ~ 1.0
+	fcsSlewDegPerRpm = 0.05
+	#Maximum dead-reckoning extrapolation horizon (seconds) for smooth 20 Hz target tracking between radar sweeps.
+	# Default: 3.0
+	# Range: 0.0 ~ 10.0
+	fcsDeadReckonMaxSeconds = 3.0

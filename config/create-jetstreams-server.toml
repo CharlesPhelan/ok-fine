@@ -1,0 +1,16 @@
+#Enable the jetstream zone for players and fully elevated connected sublevels.
+enabled = true
+#Minimum world Y for the lowest point of a connected vehicle, or a free player's feet. No upper boundary or speed cap is added.
+# Default: 330.0
+# Range: -2048.0 ~ 3.0E7
+minimumHeight = 330.0
+#Keep occupants and loose entities in a ship-relative frame while the whole connected ship is in the jetstream. Treat tilt within one degree as level for occupant collisions.
+stableCabin = true
+#Apply normal player fall damage relative to the deck in stable cabins.
+cabinFallDamage = true
+#Extend Sable's default atmosphere so air-dependent lift and propellers can reach the jetstream. Disable to restore the original pressure curve.
+extendAirPressure = true
+#World Y where the extended default atmosphere reaches zero pressure. Default 380 bridges the Y=330 jetstream entry. Never lowers an existing atmosphere cutoff; custom pressure curves are preserved.
+# Default: 380.0
+# Range: -2048.0 ~ 3.0E7
+airPressureZeroHeight = 380.0

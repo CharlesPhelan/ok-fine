@@ -1,0 +1,6 @@
+#Enable magic ammo infusion. Disabled by default.
+enableMagicAmmo = false
+#Enable firearm scopes and first-person sight alignment.
+enableScopes = true
+#Enable the extension's dual-wield handling.
+enableDualWield = true

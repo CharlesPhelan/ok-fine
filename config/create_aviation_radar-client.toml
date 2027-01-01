@@ -1,0 +1,44 @@
+[visuals]
+	#Draw soft trails behind fast rotor blades and make the blades partly see-through.
+	rotorBlur = true
+	#Rotor speed at which the trails reach full strength and the blades are about half faded.
+	# Default: 96.0
+	# Range: 1.0 ~ 1024.0
+	rotorBlurRpm = 96.0
+	#Show link lines while holding the Flight Link Tool or Radar Data Link.
+	showLinkLines = true
+	washParticles = true
+
+#Rotor sounds, cockpit 'Bitchin Betty' US military voice warning & ATC notification system
+[audio]
+	#Play rotor and turbine sounds.
+	rotorSounds = true
+	#Volume of rotor and turbine sounds.
+	# Default: 0.6
+	# Range: 0.0 ~ 1.0
+	rotorSoundVolume = 0.6
+	#Play 'Bitchin Betty' cockpit voice warnings and ATC radio alerts.
+	bettyVoiceWarnings = true
+	#Volume multiplier for Bitchin' Betty voice warnings and ATC alerts.
+	# Default: 0.9
+	# Range: 0.0 ~ 2.0
+	bettyVolume = 0.9
+	#Seconds between repeated voice warnings while an alert condition persists.
+	# Default: 4.5
+	# Range: 2.0 ~ 15.0
+	bettyRepeatSeconds = 4.5
+	#Max distance (blocks) from a Flight Computer to hear cockpit Bitchin' Betty voice warnings.
+	# Default: 14.0
+	# Range: 4.0 ~ 32.0
+	bettyRangeBlocks = 14.0
+
+#Xaero's World Map radar coverage & ATC tower overlay
+[xaeroMap]
+	#Show subtle radar coverage range circles on Xaero's World Map (also toggleable directly on the map screen).
+	xaeroShowRadarRange = true
+	#Show ATC Tower Radio icons and callsigns on Xaero's World Map (also toggleable directly on the map screen).
+	xaeroShowAtcTowers = true
+	#Fill opacity of radar coverage circles on Xaero's World Map (0.0 = perimeter ring only, 0.055 = subtle non-intrusive tint).
+	# Default: 0.055
+	# Range: 0.0 ~ 0.35
+	xaeroRadarFillOpacity = 0.055

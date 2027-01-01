@@ -902,6 +902,13 @@
     "priority": false,
     "neighbors": []
   },
+  "minecraft:dappled_forest": {
+    "id": "minecraft:dappled_forest",
+    "size": 1.0,
+    "rarity": 1.0,
+    "priority": false,
+    "neighbors": []
+  },
   "minecraft:dark_forest": {
     "id": "minecraft:dark_forest",
     "size": 1.0,

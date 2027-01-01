@@ -1,0 +1,13 @@
+name = "Iron's Arms Artifice Aiming Extension"
+filename = "Irons-Arms-n-Artifice-Extension-1.1-NeoForge-1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "158188a728dbddfaf0aaf373b6643ecffda02797"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10679789
+project-id = 1831193
